@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ja">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d11">
+  <title>MIRUIE（みるいえ）｜平面図を、歩ける3Dに。</title>
+  <meta name="description" content="MIRUIE は、平面図の PDF を開くと 3D になる Web のツールです。歩いて見て、建材を選び、直したい所を伝えられます。">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans+JP:wght@200;300;400;700&display=swap">
+  <script type="module" crossorigin src="./assets/main-D9rk5NcO.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/pending-C_xOjWmQ.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-BvWO1PDY.css">
+</head>
+<body>
+  <!-- 上の帯：下へ送ると出る -->
+  <header class="sitehdr">
+    <div class="wrap">
+      <a class="logo" href="./" aria-label="MIRUIE トップ">
+        <svg viewBox="0 0 112 70" width="32" height="20" aria-hidden="true"><g fill="none" stroke="#f2f2f2" stroke-width="5" stroke-linecap="square"><path d="M60 18H6V62H60V47"/><path d="M30 18V31M30 43V62"/><path d="M84 4L108 18V48L84 62L60 48V18Z"/><path d="M60 18L84 32L108 18M84 32V62"/></g></svg>
+        <span>MIRUIE</span>
+      </a>
+      <nav aria-label="ページ内">
+        <a href="./" aria-current="page">トップ</a>
+        <a href="#features">できること</a>
+        <a href="#how">使い方</a>
+        <button type="button" data-open>図面を開く</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 最初の画面 -->
+  <section class="first">
+    <div class="bgw" aria-hidden="true"><img src="top/plan-lines.svg" alt=""><div class="sh"></div></div>
+    <div class="fb">
+      <div class="lgbox">
+        <svg viewBox="0 0 620 120" role="img" aria-label="MIRUIE">
+          <!-- 補助線（動くときだけ出て、消える） -->
+          <g class="guides" fill="none" stroke="#f2f2f2" stroke-width=".6" aria-hidden="true">
+            <path pathLength="1" d="M0 34H620"/>
+            <path pathLength="1" d="M0 104H620"/>
+            <path pathLength="1" d="M8 0V120"/>
+            <path pathLength="1" d="M104 0V120"/>
+            <path pathLength="1" d="M180 0V120"/>
+          </g>
+          <g class="mark" fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="square">
+            <path class="m1" pathLength="1" d="M104 34H8V104H104V80"/>
+            <path class="m2" pathLength="1" d="M46 34V56M46 74V104"/>
+            <path class="m3" pathLength="1" d="M142 12L180 34V82L142 104L104 82V34Z"/>
+            <path class="m4" pathLength="1" d="M104 34L142 56L180 34M142 56V104"/>
+          </g>
+          <text class="word" x="222" y="86">MIRUIE</text>
+        </svg>
+      </div>
+      <h1 class="fh1">平面図を、歩ける3Dに。</h1>
+      <div class="acts">
+        <button class="go" type="button" data-open>図面（PDF）を開く</button>
+        <a class="sample" href="app.html">サンプルの家を見る</a>
+      </div>
+      <p class="keep">PDF はこの画面へドラッグしても開けます。図面はブラウザの中だけで読み取り、どこにも送りません。</p>
+    </div>
+    <a class="sc" href="#features"><span>SCROLL</span><svg viewBox="0 0 12 34" width="12" height="34" aria-hidden="true"><path d="M6 0V32M1 26L6 32L11 26" fill="none" stroke="currentColor"/></svg></a>
+  </section>
+  <div class="fade" aria-hidden="true"></div>
+  <figure class="wrap stage"><img src="top/jw-ext.jpg" alt="架空の間取りから作った家の 3D（外観）" width="1600" height="1000"></figure>
+
+  <main class="wrap">
+    <section class="sec" id="features">
+      <h2>このツールでできること</h2>
+      <div class="feats">
+        <div class="feat">
+          <div>
+            <h3>平面図から、<br>そのまま3Dへ</h3>
+            <p>1/100の平面図（PDF）を開くと、壁・窓・ドア・部屋・設備・寝具を読み取って、3Dにします。図面を描き直す必要はありません。</p>
+          </div>
+          <div class="fv pair">
+            <figure><img src="top/plan-paper.svg" alt="架空の間取りの平面図" width="940" height="960" loading="lazy"></figure>
+            <svg class="ar" viewBox="0 0 44 12" width="44" height="12" aria-hidden="true"><path d="M0 6H42M35 1L42 6L35 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+            <figure><img src="top/jw-plan.jpg" alt="同じ間取りを上から見た 3D" width="1400" height="900" loading="lazy"></figure>
+          </div>
+        </div>
+        <div class="feat rev">
+          <div>
+            <h3>部屋の中を、<br>歩いて確かめる</h3>
+            <p>目の高さで歩けるので、広さや天井の高さ、窓の位置が伝わります。窓の大きさは、図面に書かれた寸法を使います。</p>
+          </div>
+          <div class="fv"><img src="top/jw-int.jpg" alt="架空の間取りの LDK を室内から見た 3D" width="1400" height="900" loading="lazy"></div>
+        </div>
+        <div class="feat">
+          <div>
+            <h3>色や高さは、<br>その場で選ぶ</h3>
+            <p>床・壁紙・建具・外壁・屋根の色と、室内ドアの高さを、お客様と一緒に切り替えられます。直したい所はピンで残し、まとめを印刷できます。</p>
+          </div>
+          <div class="fv"><img src="top/jw-wide.jpg" alt="架空の間取りの外観の 3D" width="1600" height="1000" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="how">
+      <h2>使い方</h2>
+      <div class="pre">
+        <div><em>01</em><p><b>図面を開く</b><br>「図面（PDF）を開く」で選ぶか、画面へドラッグします。</p></div>
+        <div><em>02</em><p><b>自動で読み取る</b><br>数秒で3Dになります。自信がない所は「メニュー」の「修正」に出ます。</p></div>
+        <div><em>03</em><p><b>歩いて、選ぶ</b><br>外から、上から、部屋の中から見ながら、色やドアの高さを選びます。</p></div>
+        <div><em>04</em><p><b>伝える</b><br>直したい所にピンを立てて、まとめを印刷・PDFにします。</p></div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2>読み取れる図面</h2>
+      <div class="pre">
+        <div><em>対象</em><p>線のデータが入った1/100の平面図（PDF）。jw-auto-plan の plan.json も開けます。</p></div>
+        <div><em>注意</em><p>スキャンした画像は読めません。線の太さの描き方が違う図面は、うまく読めないことがあります。</p></div>
+        <div><em>未対応</em><p>階段、寝具以外の家具、冷蔵庫・洗濯機・収納。屋根は、指定がなければ無落雪屋根にします。建材の色は目安です。</p></div>
+      </div>
+    </section>
+
+    <nav class="next" aria-label="つぎに">
+      <a href="app.html"><span><em>SAMPLE</em><b>サンプルの家を歩いてみる</b></span><svg viewBox="0 0 44 10" aria-hidden="true"><path d="M0 5H43M36 0L43 5L36 10" fill="none" stroke="currentColor"/></svg></a>
+      <button type="button" data-open><span><em>OPEN</em><b>お手元の図面（PDF）を開く</b></span><svg viewBox="0 0 44 10" aria-hidden="true"><path d="M0 5H43M36 0L43 5L36 10" fill="none" stroke="currentColor"/></svg></button>
+      <a href="https://hiro11sbr.github.io/jw-auto-draw/" target="_blank" rel="noopener"><span><em>TOOL</em><b>jw-auto-plan（平面図を JW_CAD に変換する）</b></span><svg viewBox="0 0 44 10" aria-hidden="true"><path d="M0 5H43M36 0L43 5L36 10" fill="none" stroke="currentColor"/></svg></a>
+    </nav>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>MIRUIE</p>
+      <p>画面の画像は、すべて架空の間取りです。jw-auto-plan は別の作者による非公式のツールです。各社の商品名は、各社の商標または登録商標です。</p>
+    </div>
+  </footer>
+
+  <input type="file" id="topFile" accept=".pdf,application/pdf,.json,application/json" hidden>
+  <div class="top-drop" id="topDrop" hidden><p>平面図の PDF・間取りデータをここへ</p></div>
+</body>
+</html>

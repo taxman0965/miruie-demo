@@ -1,0 +1,15 @@
+MIRUIE で使っている質感の画像（public/textures）
+
+すべて ambientCG（https://ambientcg.com）の素材をもとに、MIRUIE 用に加工したもの。
+ライセンス：CC0 1.0 Universal（https://docs.ambientcg.com/license/）
+  商用利用可・クレジット表記不要。
+
+もとの素材（2026-11-24 に 1K-JPG をダウンロード）
+- WoodFloor051  https://ambientcg.com/view?id=WoodFloor051
+    tex-wood-color.jpg（色を抜いて明るさをそろえた）、tex-wood-normal.jpg、tex-wood-rough.jpg
+- Plaster001    https://ambientcg.com/view?id=Plaster001
+    tex-plaster-normal.jpg
+- Tiles107      https://ambientcg.com/view?id=Tiles107
+    tex-tile-color.jpg（色を抜いて明るさをそろえた）、tex-tile-normal.jpg、tex-tile-rough.jpg
+
+加工：大きさを 1024 または 512 角に、JPEG で圧縮。色の画像は、カタログの色を掛けられるよう、色を抜いた。

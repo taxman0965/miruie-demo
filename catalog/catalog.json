@@ -1,0 +1,467 @@
+{
+ "format": "miruie-catalog",
+ "version": "1.0.2",
+ "updated": "2026-11-21",
+ "products": [
+  {
+   "id": "lixil-lasissa-d-floor-earth",
+   "category": "floor",
+   "maker": "LIXIL",
+   "series": "ラシッサD フロア アース",
+   "note": "色名は販売店の掲載から（公式資料で要確認）。見た目の色はおおよそ。品番は未確認",
+   "variants": [
+    {
+     "id": "italian-walnut",
+     "name": "イタリアンウォルナット",
+     "code": null,
+     "color": "#5a3d2b",
+     "pattern": "planks",
+     "roughness": 0.45,
+     "image": null,
+     "source": "色名：カインズ通販サイトの「LIXIL ラシッサDフロアアース」商品ページの色柄の一覧（2026-11-21 確認。ほかに9色あり、公式資料で要確認）。見た目の色は、色名からのおおよその値",
+     "verified": false
+    },
+    {
+     "id": "maple",
+     "name": "メープル",
+     "code": null,
+     "color": "#e3c9a0",
+     "pattern": "planks",
+     "roughness": 0.45,
+     "image": null,
+     "source": "色名：カインズ通販サイトの「LIXIL ラシッサDフロアアース」商品ページの色柄の一覧（2026-11-21 確認。ほかに9色あり、公式資料で要確認）。見た目の色は、色名からのおおよその値",
+     "verified": false
+    },
+    {
+     "id": "rough-oak",
+     "name": "ラフオーク",
+     "code": null,
+     "color": "#b89a74",
+     "pattern": "planks",
+     "roughness": 0.45,
+     "image": null,
+     "source": "色名：カインズ通販サイトの「LIXIL ラシッサDフロアアース」商品ページの色柄の一覧（2026-11-21 確認。ほかに9色あり、公式資料で要確認）。見た目の色は、色名からのおおよその値",
+     "verified": false
+    },
+    {
+     "id": "greige-elm",
+     "name": "グレージュエルム",
+     "code": null,
+     "color": "#a89d8e",
+     "pattern": "planks",
+     "roughness": 0.45,
+     "image": null,
+     "source": "色名：カインズ通販サイトの「LIXIL ラシッサDフロアアース」商品ページの色柄の一覧（2026-11-21 確認。ほかに9色あり、公式資料で要確認）。見た目の色は、色名からのおおよその値",
+     "verified": false
+    },
+    {
+     "id": "teak",
+     "name": "チーク",
+     "code": null,
+     "color": "#8a5a36",
+     "pattern": "planks",
+     "roughness": 0.45,
+     "image": null,
+     "source": "色名：カインズ通販サイトの「LIXIL ラシッサDフロアアース」商品ページの色柄の一覧（2026-11-21 確認。ほかに9色あり、公式資料で要確認）。見た目の色は、色名からのおおよその値",
+     "verified": false
+    },
+    {
+     "id": "white-oak",
+     "name": "ホワイトオーク",
+     "code": null,
+     "color": "#d8c7a8",
+     "pattern": "planks",
+     "roughness": 0.45,
+     "image": null,
+     "source": "色名：カインズ通販サイトの「LIXIL ラシッサDフロアアース」商品ページの色柄の一覧（2026-11-21 確認。ほかに9色あり、公式資料で要確認）。見た目の色は、色名からのおおよその値",
+     "verified": false
+    },
+    {
+     "id": "natural-oak",
+     "name": "ナチュラルオーク",
+     "code": null,
+     "color": "#c49a6a",
+     "pattern": "planks",
+     "roughness": 0.45,
+     "image": null,
+     "source": "色名：カインズ通販サイトの「LIXIL ラシッサDフロアアース」商品ページの色柄の一覧（2026-11-21 確認。ほかに9色あり、公式資料で要確認）。見た目の色は、色名からのおおよその値",
+     "verified": false
+    },
+    {
+     "id": "light-oak",
+     "name": "ライトオーク",
+     "code": null,
+     "color": "#d6b58a",
+     "pattern": "planks",
+     "roughness": 0.45,
+     "image": null,
+     "source": "色名：カインズ通販サイトの「LIXIL ラシッサDフロアアース」商品ページの色柄の一覧（2026-11-21 確認。ほかに9色あり、公式資料で要確認）。見た目の色は、色名からのおおよその値",
+     "verified": false
+    },
+    {
+     "id": "chocolat-oak",
+     "name": "ショコラオーク",
+     "code": null,
+     "color": "#5e4332",
+     "pattern": "planks",
+     "roughness": 0.45,
+     "image": null,
+     "source": "色名：カインズ通販サイトの「LIXIL ラシッサDフロアアース」商品ページの色柄の一覧（2026-11-21 確認。ほかに9色あり、公式資料で要確認）。見た目の色は、色名からのおおよその値",
+     "verified": false
+    },
+    {
+     "id": "white-paint",
+     "name": "ホワイトペイント",
+     "code": null,
+     "color": "#ece8e0",
+     "pattern": "planks",
+     "roughness": 0.45,
+     "image": null,
+     "source": "色名：カインズ通販サイトの「LIXIL ラシッサDフロアアース」商品ページの色柄の一覧（2026-11-21 確認。ほかに9色あり、公式資料で要確認）。見た目の色は、色名からのおおよその値",
+     "verified": false
+    },
+    {
+     "id": "chestnut",
+     "name": "チェスナット",
+     "code": null,
+     "color": "#8b6243",
+     "pattern": "planks",
+     "roughness": 0.45,
+     "image": null,
+     "source": "色名：カインズ通販サイトの「LIXIL ラシッサDフロアアース」商品ページの色柄の一覧（2026-11-21 確認。ほかに9色あり、公式資料で要確認）。見た目の色は、色名からのおおよその値",
+     "verified": false
+    },
+    {
+     "id": "cherry",
+     "name": "チェリー",
+     "code": null,
+     "color": "#9a5b3c",
+     "pattern": "planks",
+     "roughness": 0.45,
+     "image": null,
+     "source": "色名：カインズ通販サイトの「LIXIL ラシッサDフロアアース」商品ページの色柄の一覧（2026-11-21 確認。ほかに9色あり、公式資料で要確認）。見た目の色は、色名からのおおよその値",
+     "verified": false
+    },
+    {
+     "id": "walnut",
+     "name": "ウォールナット",
+     "code": null,
+     "color": "#6b4a35",
+     "pattern": "planks",
+     "roughness": 0.45,
+     "image": null,
+     "source": "色名：カインズ通販サイトの「LIXIL ラシッサDフロアアース」商品ページの色柄の一覧（2026-11-21 確認。ほかに9色あり、公式資料で要確認）。見た目の色は、色名からのおおよその値",
+     "verified": false
+    },
+    {
+     "id": "wide-rose-cherry",
+     "name": "ワイドローズチェリー",
+     "code": null,
+     "color": "#a8684a",
+     "pattern": "planks",
+     "roughness": 0.45,
+     "image": null,
+     "source": "色名：カインズ通販サイトの「LIXIL ラシッサDフロアアース」商品ページの色柄の一覧（2026-11-21 確認。ほかに9色あり、公式資料で要確認）。見た目の色は、色名からのおおよその値",
+     "verified": false
+    }
+   ]
+  },
+  {
+   "id": "sangetsu-floortile",
+   "category": "wetFloor",
+   "maker": "サンゲツ",
+   "series": "フロアタイル",
+   "note": "色・品番はまだメーカーの資料で確認していない仮の値（verified:false）。確認したら置き換える",
+   "variants": [
+    {
+     "id": "white",
+     "name": "白系（仮）",
+     "code": null,
+     "color": "#e6e2da",
+     "pattern": "tile",
+     "image": null,
+     "source": null,
+     "verified": false,
+     "size": [
+      0.3,
+      0.3
+     ],
+     "roughness": 0.35
+    },
+    {
+     "id": "beige",
+     "name": "ベージュ系（仮）",
+     "code": null,
+     "color": "#cbbba3",
+     "pattern": "tile",
+     "image": null,
+     "source": null,
+     "verified": false,
+     "size": [
+      0.3,
+      0.3
+     ],
+     "roughness": 0.4
+    },
+    {
+     "id": "gray",
+     "name": "グレー系（仮）",
+     "code": null,
+     "color": "#8f8e8a",
+     "pattern": "tile",
+     "image": null,
+     "source": null,
+     "verified": false,
+     "size": [
+      0.45,
+      0.45
+     ],
+     "roughness": 0.45
+    }
+   ]
+  },
+  {
+   "id": "sangetsu-500",
+   "category": "wallcloth",
+   "maker": "サンゲツ",
+   "series": "500番台（量産品クロス）",
+   "note": "色・品番はまだメーカーの資料で確認していない仮の値（verified:false）。確認したら置き換える",
+   "variants": [
+    {
+     "id": "white",
+     "name": "ホワイト（仮）",
+     "code": null,
+     "color": "#f3f1ec",
+     "pattern": "cloth",
+     "image": null,
+     "source": null,
+     "verified": false,
+     "roughness": 0.95
+    },
+    {
+     "id": "offwhite",
+     "name": "オフホワイト（仮）",
+     "code": null,
+     "color": "#ece6da",
+     "pattern": "cloth",
+     "image": null,
+     "source": null,
+     "verified": false,
+     "roughness": 0.95
+    },
+    {
+     "id": "lightgray",
+     "name": "ライトグレー（仮）",
+     "code": null,
+     "color": "#d9d8d4",
+     "pattern": "cloth",
+     "image": null,
+     "source": null,
+     "verified": false,
+     "roughness": 0.95
+    },
+    {
+     "id": "beige",
+     "name": "ベージュ（仮）",
+     "code": null,
+     "color": "#e3d6c2",
+     "pattern": "cloth",
+     "image": null,
+     "source": null,
+     "verified": false,
+     "roughness": 0.95
+    }
+   ]
+  },
+  {
+   "id": "eidai-skism",
+   "category": "door",
+   "maker": "永大産業",
+   "series": "スキスム",
+   "note": "色・品番はまだメーカーの資料で確認していない仮の値（verified:false）。確認したら置き換える",
+   "variants": [
+    {
+     "id": "white",
+     "name": "ホワイト系（仮）",
+     "code": null,
+     "color": "#efece6",
+     "pattern": "plain",
+     "image": null,
+     "source": null,
+     "verified": false,
+     "roughness": 0.5
+    },
+    {
+     "id": "natural",
+     "name": "ナチュラル系（仮）",
+     "code": null,
+     "color": "#c8a77f",
+     "pattern": "woodgrain",
+     "image": null,
+     "source": null,
+     "verified": false,
+     "roughness": 0.55
+    },
+    {
+     "id": "brown",
+     "name": "ブラウン系（仮）",
+     "code": null,
+     "color": "#6b4a35",
+     "pattern": "woodgrain",
+     "image": null,
+     "source": null,
+     "verified": false,
+     "roughness": 0.55
+    },
+    {
+     "id": "gray",
+     "name": "グレー系（仮）",
+     "code": null,
+     "color": "#8b8781",
+     "pattern": "plain",
+     "image": null,
+     "source": null,
+     "verified": false,
+     "roughness": 0.55
+    }
+   ]
+  },
+  {
+   "id": "ykkap-innovest",
+   "category": "entranceDoor",
+   "maker": "YKK AP",
+   "series": "イノベスト",
+   "note": "色・品番はまだメーカーの資料で確認していない仮の値（verified:false）。確認したら置き換える",
+   "variants": [
+    {
+     "id": "std",
+     "name": "標準（仮）",
+     "code": null,
+     "color": "#4a4440",
+     "pattern": "plain",
+     "image": null,
+     "source": null,
+     "verified": false
+    }
+   ]
+  },
+  {
+   "id": "ykkap-apw430",
+   "category": "sash",
+   "maker": "YKK AP",
+   "series": "APW430",
+   "note": "色・品番はまだメーカーの資料で確認していない仮の値（verified:false）。確認したら置き換える",
+   "variants": [
+    {
+     "id": "std",
+     "name": "標準（仮）",
+     "code": null,
+     "color": "#dedfdd",
+     "pattern": "plain",
+     "image": null,
+     "source": null,
+     "verified": false
+    }
+   ]
+  },
+  {
+   "id": "takara-ofelia",
+   "category": "kitchen",
+   "maker": "タカラスタンダード",
+   "series": "オフェリア",
+   "note": "色・品番はまだメーカーの資料で確認していない仮の値（verified:false）。確認したら置き換える",
+   "variants": [
+    {
+     "id": "std",
+     "name": "標準（仮）",
+     "code": null,
+     "color": "#efede8",
+     "pattern": "plain",
+     "image": null,
+     "source": null,
+     "verified": false
+    }
+   ]
+  },
+  {
+   "id": "takara-relaxia",
+   "category": "bath",
+   "maker": "タカラスタンダード",
+   "series": "リラクシア",
+   "note": "色・品番はまだメーカーの資料で確認していない仮の値（verified:false）。確認したら置き換える",
+   "variants": [
+    {
+     "id": "std",
+     "name": "標準（仮）",
+     "code": null,
+     "color": "#f2f1ee",
+     "pattern": "plain",
+     "image": null,
+     "source": null,
+     "verified": false
+    }
+   ]
+  },
+  {
+   "id": "toto-zj1",
+   "category": "toilet",
+   "maker": "TOTO",
+   "series": "ZJ1",
+   "note": "色・品番はまだメーカーの資料で確認していない仮の値（verified:false）。確認したら置き換える",
+   "variants": [
+    {
+     "id": "std",
+     "name": "標準（仮）",
+     "code": null,
+     "color": "#f4f4f2",
+     "pattern": "plain",
+     "image": null,
+     "source": null,
+     "verified": false
+    }
+   ]
+  },
+  {
+   "id": "aica-stylish-counter",
+   "category": "vanity",
+   "maker": "アイカ工業",
+   "series": "スタイリッシュカウンター",
+   "note": "色・品番はまだメーカーの資料で確認していない仮の値（verified:false）。確認したら置き換える",
+   "variants": [
+    {
+     "id": "std",
+     "name": "標準（仮）",
+     "code": null,
+     "color": "#efede8",
+     "pattern": "plain",
+     "image": null,
+     "source": null,
+     "verified": false
+    }
+   ]
+  },
+  {
+   "id": "riviera-tile",
+   "category": "porchTile",
+   "maker": "（メーカーを確認）",
+   "series": "Riviera",
+   "note": "色・品番はまだメーカーの資料で確認していない仮の値（verified:false）。確認したら置き換える",
+   "variants": [
+    {
+     "id": "std",
+     "name": "標準（仮）",
+     "code": null,
+     "color": "#a9a59e",
+     "pattern": "tile",
+     "image": null,
+     "source": null,
+     "verified": false,
+     "size": [
+      0.3,
+      0.3
+     ]
+    }
+   ]
+  }
+ ]
+}
