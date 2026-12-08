@@ -11,9 +11,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600;700&display=swap">
-  <script type="module" crossorigin src="./assets/app-MkUViz2Z.js"></script>
+  <script type="module" crossorigin src="./assets/app-BL7eh-Xr.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/pending-C_xOjWmQ.js">
-  <link rel="stylesheet" crossorigin href="./assets/app-dZTITXIl.css">
+  <link rel="stylesheet" crossorigin href="./assets/app-VKPZCijK.css">
 </head>
 <body>
   <div class="app">
@@ -25,6 +25,11 @@
           <button type="button" id="quickPin" class="act pin" aria-pressed="true" hidden>ピンをやめる</button>
           <button type="button" id="menuBtn" class="act" aria-expanded="false">メニュー<span class="badge" id="badgeMenu" hidden></span></button>
         </div>
+      </div>
+      <!-- カラー（外から見て色を選ぶ）と、ウォークスルー（部屋の中を歩く）の切り替え -->
+      <div class="mode" id="modeSeg" role="radiogroup" aria-label="見かた" hidden>
+        <button type="button" role="radio" data-mode="color" aria-checked="true">カラー</button>
+        <button type="button" role="radio" data-mode="walk" aria-checked="false">ウォークスルー</button>
       </div>
       <div class="now" id="now" hidden></div>
       <!-- サンプルを表示しているときの案内（plan.json を開くと消える） -->
