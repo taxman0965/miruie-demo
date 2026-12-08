@@ -11,9 +11,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans+JP:wght@200;300;400;700&display=swap">
-  <script type="module" crossorigin src="./assets/main-D9rk5NcO.js"></script>
+  <script type="module" crossorigin src="./assets/main-C2xUbheM.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/pending-C_xOjWmQ.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-BvWO1PDY.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-BezAxSKP.css">
 </head>
 <body>
   <!-- 上の帯：下へ送ると出る -->
@@ -60,7 +60,7 @@
         <button class="go" type="button" data-open>図面（PDF）を開く</button>
         <a class="sample" href="app.html">サンプルの家を見る</a>
       </div>
-      <p class="keep">PDF はこの画面へドラッグしても開けます。図面はブラウザの中だけで読み取り、どこにも送りません。</p>
+      <p class="keep"><span class="by-mouse">PDF はこの画面へドラッグしても開けます。</span><span class="by-touch">端末に保存した PDF を選んで開きます。</span>図面はブラウザの中だけで読み取り、どこにも送りません。</p>
     </div>
     <a class="sc" href="#features"><span>SCROLL</span><svg viewBox="0 0 12 34" width="12" height="34" aria-hidden="true"><path d="M6 0V32M1 26L6 32L11 26" fill="none" stroke="currentColor"/></svg></a>
   </section>
@@ -102,7 +102,7 @@
     <section class="sec" id="how">
       <h2>使い方</h2>
       <div class="pre">
-        <div><em>01</em><p><b>図面を開く</b><br>「図面（PDF）を開く」で選ぶか、画面へドラッグします。</p></div>
+        <div><em>01</em><p><b>図面を開く</b><br><span class="by-mouse">「図面（PDF）を開く」で選ぶか、画面へドラッグします。</span><span class="by-touch">「図面（PDF）を開く」を押して、端末に保存した PDF を選びます。</span></p></div>
         <div><em>02</em><p><b>自動で読み取る</b><br>数秒で3Dになります。自信がない所は「メニュー」の「修正」に出ます。</p></div>
         <div><em>03</em><p><b>歩いて、選ぶ</b><br>外から、上から、部屋の中から見ながら、色やドアの高さを選びます。</p></div>
         <div><em>04</em><p><b>伝える</b><br>直したい所にピンを立てて、まとめを印刷・PDFにします。</p></div>
@@ -132,7 +132,7 @@
     </div>
   </footer>
 
-  <input type="file" id="topFile" accept=".pdf,application/pdf,.json,application/json" hidden>
+  <input type="file" id="topFile" accept=".pdf,application/pdf,.json,application/json" multiple hidden>
   <div class="top-drop" id="topDrop" hidden><p>平面図の PDF・間取りデータをここへ</p></div>
 </body>
 </html>

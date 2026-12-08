@@ -11,9 +11,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600;700&display=swap">
-  <script type="module" crossorigin src="./assets/app-WWJCBqYw.js"></script>
+  <script type="module" crossorigin src="./assets/app-LKewW-pz.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/pending-C_xOjWmQ.js">
-  <link rel="stylesheet" crossorigin href="./assets/app-g3c9-e7F.css">
+  <link rel="stylesheet" crossorigin href="./assets/app-B9YY1JRh.css">
 </head>
 <body>
   <div class="app">
@@ -22,9 +22,7 @@
       <div class="top">
         <h1 id="title">読み込み中…</h1>
         <div class="actions">
-          <button type="button" id="reviewBtn" class="act" hidden>読み取りを確認</button>
-          <button type="button" id="quickPin" class="act pin" aria-pressed="false">ピンを立てる</button>
-          <button type="button" class="act printBtn">まとめを印刷</button>
+          <button type="button" id="quickPin" class="act pin" aria-pressed="true" hidden>ピンをやめる</button>
           <button type="button" id="menuBtn" class="act" aria-expanded="false">メニュー<span class="badge" id="badgeMenu" hidden></span></button>
         </div>
       </div>
@@ -32,7 +30,7 @@
       <!-- サンプルを表示しているときの案内（plan.json を開くと消える） -->
       <div class="start" id="startCard" hidden>
         <b>サンプルを表示しています</b>
-        <p>平面図の PDF か間取りデータ（plan.json）を、この画面へドラッグすると切り替わります。</p>
+        <p>平面図の PDF か間取りデータ（plan.json）を、<span class="by-mouse">この画面へドラッグすると</span><span class="by-touch">「ファイルを選ぶ」で選ぶと</span>切り替わります。</p>
         <div class="row">
           <button type="button" id="startOpen">ファイルを選ぶ</button>
           <button type="button" id="startClose">閉じる</button>
@@ -90,6 +88,9 @@
     </div>
   </div>
 
+  <!-- 画像の図面（線のデータがない PDF）から、壁を読む -->
+  <div class="imgread" id="imageRead" hidden></div>
+
   <!-- 読み取りの確認・修正：元の PDF に重ねて見て、数字で直す -->
   <div class="editor" id="editor" hidden></div>
 
@@ -99,6 +100,12 @@
     <div class="drawer-head">
       <a class="logo" href="./" title="トップページへ"><svg viewBox="0 0 112 70" width="30" height="19" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="square"><path d="M60 18H6V62H60V47"/><path d="M30 18V31M30 43V62"/><path d="M84 4L108 18V48L84 62L60 48V18Z"/><path d="M60 18L84 32L108 18M84 32V62"/></g></svg>MIRUIE</a>
       <button type="button" id="drawerClose">閉じる</button>
+    </div>
+    <div class="drawer-actions">
+      <button type="button" id="reviewBtn" hidden>読み取りを確認</button>
+      <button type="button" id="imageAgain" hidden>壁を指して読み直す</button>
+      <button type="button" id="menuPin">ピンを立てる</button>
+      <button type="button" class="printBtn">まとめを印刷・PDF</button>
     </div>
     <nav class="tabs" role="tablist" aria-label="メニュー">
       <button type="button" role="tab" data-tab="material" aria-selected="true">選んだ建材<span class="badge" id="badgeMaterial" hidden></span></button>
