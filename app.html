@@ -11,9 +11,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600;700&display=swap">
-  <script type="module" crossorigin src="./assets/app-Dzgy8jLJ.js"></script>
+  <script type="module" crossorigin src="./assets/app-MkUViz2Z.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/pending-C_xOjWmQ.js">
-  <link rel="stylesheet" crossorigin href="./assets/app-DqCG2iaS.css">
+  <link rel="stylesheet" crossorigin href="./assets/app-dZTITXIl.css">
 </head>
 <body>
   <div class="app">
@@ -48,14 +48,13 @@
       <div class="toast" id="toast" hidden></div>
       <!-- 室内：指で歩くボタン（押している間だけ進む） -->
       <div class="walkpad" id="walkpad" hidden>
-        <div class="cap2">歩く</div>
         <div class="g">
           <span></span>
-          <button type="button" data-k="w" aria-label="前へ">▲</button>
+          <button type="button" data-k="w" aria-label="前へ">▲<i class="key" aria-hidden="true">W</i></button>
           <span></span>
-          <button type="button" data-k="arrowleft" aria-label="左を向く">◀</button>
-          <button type="button" data-k="s" aria-label="後ろへ">▼</button>
-          <button type="button" data-k="arrowright" aria-label="右を向く">▶</button>
+          <button type="button" data-k="arrowleft" aria-label="左を向く">◀<i class="key" aria-hidden="true">←</i></button>
+          <button type="button" data-k="s" aria-label="後ろへ">▼<i class="key" aria-hidden="true">S</i></button>
+          <button type="button" data-k="arrowright" aria-label="右を向く">▶<i class="key" aria-hidden="true">→</i></button>
         </div>
       </div>
       <div class="hint" id="hint"></div>
@@ -63,6 +62,7 @@
     </div>
 
     <footer class="bar" id="bar">
+      <button type="button" class="bar-tab" id="barTab" aria-expanded="true" aria-label="下の帯をしまう"></button>
       <div class="bl">
         <div class="cap">見る場所</div>
         <div class="floors" id="floorSeg" role="radiogroup" aria-label="外観・階"></div>
