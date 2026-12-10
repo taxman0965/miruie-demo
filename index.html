@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja">
-<head><meta name="robots" content="noindex, nofollow, noarchive">
+<head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#0b0d11">
@@ -10,21 +10,20 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans+JP:wght@200;300;400;700&display=swap">
-  <script type="module" crossorigin src="./assets/main-C2xUbheM.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/pending-C_xOjWmQ.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-BezAxSKP.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans+JP:wght@200;300;400;700&display=swap">
+  <script type="module" crossorigin src="/assets/main-vkOlfgGo.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/pending-9JzZcD9a.js">
+  <link rel="stylesheet" crossorigin href="/assets/main-CLAAKZCe.css">
 </head>
 <body>
-  <!-- 上の帯：下へ送ると出る -->
+  <!-- 上の帯：ロゴと、ページ内の行き先 -->
   <header class="sitehdr">
     <div class="wrap">
       <a class="logo" href="./" aria-label="MIRUIE トップ">
-        <svg viewBox="0 0 112 70" width="32" height="20" aria-hidden="true"><g fill="none" stroke="#f2f2f2" stroke-width="5" stroke-linecap="square"><path d="M60 18H6V62H60V47"/><path d="M30 18V31M30 43V62"/><path d="M84 4L108 18V48L84 62L60 48V18Z"/><path d="M60 18L84 32L108 18M84 32V62"/></g></svg>
+        <svg viewBox="0 0 64 36" width="32" height="18" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M30 6H2V34H30"/><path d="M14 6V15M14 23V34M2 22H8"/><path d="M47 2L62 10L47 18L32 10Z"/><path d="M32 10V26L47 34V18M62 10V26L47 34"/></g></svg>
         <span>MIRUIE</span>
       </a>
       <nav aria-label="ページ内">
-        <a href="./" aria-current="page">トップ</a>
         <a href="#features">できること</a>
         <a href="#how">使い方</a>
         <button type="button" data-open>図面を開く</button>
@@ -32,40 +31,16 @@
     </div>
   </header>
 
-  <!-- 最初の画面 -->
+  <!-- 最初の画面：一行と、ゆっくり回る家 -->
   <section class="first">
-    <div class="bgw" aria-hidden="true"><img src="top/plan-lines.svg" alt=""><div class="sh"></div></div>
-    <div class="fb">
-      <div class="lgbox">
-        <svg viewBox="0 0 620 120" role="img" aria-label="MIRUIE">
-          <!-- 補助線（動くときだけ出て、消える） -->
-          <g class="guides" fill="none" stroke="#f2f2f2" stroke-width=".6" aria-hidden="true">
-            <path pathLength="1" d="M0 34H620"/>
-            <path pathLength="1" d="M0 104H620"/>
-            <path pathLength="1" d="M8 0V120"/>
-            <path pathLength="1" d="M104 0V120"/>
-            <path pathLength="1" d="M180 0V120"/>
-          </g>
-          <g class="mark" fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="square">
-            <path class="m1" pathLength="1" d="M104 34H8V104H104V80"/>
-            <path class="m2" pathLength="1" d="M46 34V56M46 74V104"/>
-            <path class="m3" pathLength="1" d="M142 12L180 34V82L142 104L104 82V34Z"/>
-            <path class="m4" pathLength="1" d="M104 34L142 56L180 34M142 56V104"/>
-          </g>
-          <text class="word" x="222" y="86">MIRUIE</text>
-        </svg>
-      </div>
-      <h1 class="fh1">平面図を、歩ける3Dに。</h1>
-      <div class="acts">
-        <button class="go" type="button" data-open>図面（PDF）を開く</button>
-        <a class="sample" href="app.html">サンプルの家を見る</a>
-      </div>
-      <p class="keep"><span class="by-mouse">PDF はこの画面へドラッグしても開けます。</span><span class="by-touch">端末に保存した PDF を選んで開きます。</span>図面はブラウザの中だけで読み取り、どこにも送りません。</p>
+    <h1 class="fh1">平面図を、<br class="sp-br">歩ける3Dに。</h1>
+    <div class="acts">
+      <button class="go" type="button" data-open>図面を開く</button>
+      <a class="sample" href="app.html">サンプルを見る</a>
     </div>
-    <a class="sc" href="#features"><span>SCROLL</span><svg viewBox="0 0 12 34" width="12" height="34" aria-hidden="true"><path d="M6 0V32M1 26L6 32L11 26" fill="none" stroke="currentColor"/></svg></a>
+    <div class="turn" id="turn"><img src="top/house.png" alt="架空の間取りから作った家の 3D" width="731" height="520"></div>
+    <p class="keep">図面はブラウザの外に出ません</p>
   </section>
-  <div class="fade" aria-hidden="true"></div>
-  <figure class="wrap stage"><img src="top/jw-ext.jpg" alt="架空の間取りから作った家の 3D（外観）" width="1600" height="1000"></figure>
 
   <main class="wrap">
     <section class="sec" id="features">
@@ -133,6 +108,6 @@
   </footer>
 
   <input type="file" id="topFile" accept=".pdf,application/pdf,.json,application/json" multiple hidden>
-  <div class="top-drop" id="topDrop" hidden><p>平面図の PDF・間取りデータをここへ</p></div>
+  <div class="top-drop" id="topDrop" hidden><p>平面図の PDF・間取りデータをここへ</p></div>
 </body>
 </html>
