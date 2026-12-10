@@ -4,16 +4,25 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#0b0d11">
-  <title>MIRUIE（みるいえ）｜平面図を、歩ける3Dに。</title>
+  <title>MIRUIE（みるいえ）｜一枚の図面から、家の中へ。</title>
   <meta name="description" content="MIRUIE は、平面図の PDF を開くと 3D になる Web のツールです。歩いて見て、建材を選び、直したい所を伝えられます。">
-  <script>document.documentElement.classList.add('js')</script>
+  <script>
+    document.documentElement.classList.add('js');
+    // はじめて来たときだけ、ロゴから家になる動きを流す（?intro を付けると、もう一度見られる）
+    try {
+      if ((/[?&]intro\b/.test(location.search) || !localStorage.getItem('miruie-intro')) && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('intro');
+        window.__introT0 = performance.now();
+      }
+    } catch (e) {}
+  </script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans+JP:wght@200;300;400;700&display=swap">
-  <script type="module" crossorigin src="./assets/main-B9cTP8jf.js"></script>
+  <script type="module" crossorigin src="./assets/main-CIp1h_3y.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/pending-45p7tLgw.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-D7CDiups.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-eF5H2ghC.css">
 </head>
 <body>
   <!-- 上の帯：ロゴと、ページ内の行き先 -->
@@ -31,9 +40,15 @@
     </div>
   </header>
 
-  <!-- 最初の画面：一行と、ゆっくり回る家 -->
+  <!-- はじめて来たときのロゴ（動きは top.css と intro.ts） -->
+  <div class="intro-logo" aria-hidden="true">
+    <svg viewBox="0 0 64 36"><g class="iplan"><path pathLength="1" style="--i:0" d="M30 6H2V34H30"/><path pathLength="1" style="--i:1" d="M14 6V15M14 23V34M2 22H8"/></g><g><path pathLength="1" style="--i:2" d="M47 2L62 10L47 18L32 10Z"/><path pathLength="1" style="--i:3" d="M32 10V26L47 34V18M62 10V26L47 34"/></g></svg>
+    <div class="iword"><span style="--i:0">M</span><span style="--i:1">I</span><span style="--i:2">R</span><span style="--i:3">U</span><span style="--i:4">I</span><span style="--i:5">E</span></div>
+  </div>
+
+  <!-- 最初の画面：ゆっくり回る家と、その横に縦書きの一行。ボタンは下 -->
   <section class="first">
-    <h1 class="fh1">平面図を、<br class="sp-br">歩ける3Dに。</h1>
+    <h1 class="fh1">一枚の図面から、<br>家の中へ。</h1>
     <div class="acts">
       <button class="go" type="button" data-open>図面を開く</button>
       <a class="sample" href="app.html">サンプルを見る</a>
