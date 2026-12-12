@@ -5,273 +5,426 @@
  "units": "mm",
  "y_up": true,
  "meta": {
-  "title": "架空の2階建て（無落雪）",
+  "title": "2階建て（サンプル）",
   "grid_mm": 910,
   "created_by": "miruie-sample",
   "spec": null,
-  "north_deg": 0
- },
- "editor": {
-  "guides": []
+  "north_deg": 14
  },
  "floors": [
   {
    "id": "1F",
-   "level_mm": 0,
-   "floor_height_mm": 2900,
    "walls": [
     {
-     "id": "1F-e1",
+     "id": "1Fw1",
      "kind": "exterior",
+     "outside": "left",
      "p1": [
-      0,
-      0
+      7427,
+      24376
      ],
      "p2": [
-      9100,
-      0
+      16527,
+      24376
      ],
      "height_mm": null,
-     "drop_mm": null,
-     "outside": "right"
+     "drop_mm": null
     },
     {
-     "id": "1F-e2",
+     "id": "1Fw2",
+     "kind": "interior",
+     "p1": [
+      12432,
+      23466
+     ],
+     "p2": [
+      13342,
+      23466
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "1Fw3",
      "kind": "exterior",
+     "outside": "left",
      "p1": [
-      9100,
-      0
+      7427,
+      22556
      ],
      "p2": [
-      9100,
-      7280
+      7882,
+      22556
      ],
      "height_mm": null,
-     "drop_mm": null,
-     "outside": "right"
+     "drop_mm": null
     },
     {
-     "id": "1F-e3",
+     "id": "1Fw4",
+     "kind": "interior",
+     "p1": [
+      7882,
+      22556
+     ],
+     "p2": [
+      16527,
+      22556
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "1Fw5",
+     "kind": "interior",
+     "p1": [
+      7427,
+      21646
+     ],
+     "p2": [
+      9247,
+      21646
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "1Fw6",
+     "kind": "interior",
+     "p1": [
+      10157,
+      21646
+     ],
+     "p2": [
+      11067,
+      21646
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "1Fw7",
+     "kind": "interior",
+     "p1": [
+      13797,
+      21646
+     ],
+     "p2": [
+      16527,
+      21646
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "1Fw8",
+     "kind": "interior",
+     "p1": [
+      7427,
+      20736
+     ],
+     "p2": [
+      9247,
+      20736
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "1Fw9",
+     "kind": "interior",
+     "p1": [
+      10157,
+      20736
+     ],
+     "p2": [
+      13797,
+      20736
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "1Fw10",
+     "kind": "interior",
+     "p1": [
+      7427,
+      19371
+     ],
+     "p2": [
+      9247,
+      19371
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "1Fw11",
+     "kind": "interior",
+     "p1": [
+      13797,
+      18916
+     ],
+     "p2": [
+      16527,
+      18916
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "1Fw12",
      "kind": "exterior",
+     "outside": "right",
      "p1": [
-      9100,
-      7280
+      7427,
+      17551
      ],
      "p2": [
-      0,
-      7280
+      8792,
+      17551
      ],
      "height_mm": null,
-     "drop_mm": null,
-     "outside": "right"
+     "drop_mm": null
     },
     {
-     "id": "1F-e4",
+     "id": "1Fw13",
+     "kind": "interior",
+     "p1": [
+      8792,
+      17551
+     ],
+     "p2": [
+      10157,
+      17551
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "1Fw14",
      "kind": "exterior",
+     "outside": "right",
      "p1": [
-      0,
-      7280
+      8792,
+      15276
      ],
      "p2": [
-      0,
-      0
-     ],
-     "height_mm": null,
-     "drop_mm": null,
-     "outside": "right"
-    },
-    {
-     "id": "1F-i1",
-     "kind": "interior",
-     "p1": [
-      6370,
-      0
-     ],
-     "p2": [
-      6370,
-      3640
+      16527,
+      15276
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "1F-i2",
-     "kind": "interior",
+     "id": "1Fw15",
+     "kind": "exterior",
+     "outside": "right",
      "p1": [
-      7280,
-      0
+      7427,
+      22556
      ],
      "p2": [
-      7280,
-      1820
+      7427,
+      15276
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "1F-i3",
-     "kind": "interior",
+     "id": "1Fw16",
+     "kind": "exterior",
+     "outside": "right",
      "p1": [
-      6370,
-      1820
+      7882,
+      24376
      ],
      "p2": [
-      7280,
-      1820
+      7882,
+      22556
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "1F-k1",
-     "kind": "kamachi",
+     "id": "1Fw17",
+     "kind": "exterior",
+     "outside": "right",
      "p1": [
-      7280,
-      1820
+      8792,
+      17551
      ],
      "p2": [
-      9100,
-      1820
+      8792,
+      15276
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "1F-i4",
+     "id": "1Fw18",
      "kind": "interior",
      "p1": [
-      6370,
-      3640
+      9247,
+      22556
      ],
      "p2": [
-      7280,
-      3640
+      9247,
+      21646
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "1F-i5",
+     "id": "1Fw19",
      "kind": "interior",
      "p1": [
-      6370,
-      3640
+      9247,
+      20736
      ],
      "p2": [
-      6370,
-      5460
+      9247,
+      19371
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "1F-i6",
+     "id": "1Fw20",
      "kind": "interior",
      "p1": [
-      7280,
-      3640
+      10157,
+      24376
      ],
      "p2": [
-      7280,
-      7280
+      10157,
+      21646
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "1F-i7",
+     "id": "1Fw21",
      "kind": "interior",
      "p1": [
-      3640,
-      5460
+      10157,
+      20736
      ],
      "p2": [
-      7280,
-      5460
+      10157,
+      16186
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "1F-i8",
+     "id": "1Fw22",
      "kind": "interior",
      "p1": [
-      5460,
-      5460
+      11067,
+      22556
      ],
      "p2": [
-      5460,
-      7280
+      11067,
+      21646
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "1F-i9",
+     "id": "1Fw23",
      "kind": "interior",
      "p1": [
-      0,
-      4550
+      12432,
+      24376
      ],
      "p2": [
-      3640,
-      4550
+      12432,
+      22556
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "1F-i10",
+     "id": "1Fw24",
      "kind": "interior",
      "p1": [
-      3640,
-      4550
+      12887,
+      22556
      ],
      "p2": [
-      3640,
-      7280
+      12887,
+      21646
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "1F-i11",
+     "id": "1Fw25",
      "kind": "interior",
      "p1": [
-      8190,
-      2730
+      13342,
+      24376
      ],
      "p2": [
-      8190,
-      6370
+      13342,
+      23466
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "1F-i12",
+     "id": "1Fw26",
      "kind": "interior",
      "p1": [
-      8190,
-      6370
+      13797,
+      22556
      ],
      "p2": [
-      9100,
-      6370
+      13797,
+      18916
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "1F-i13",
+     "id": "1Fw27",
      "kind": "interior",
      "p1": [
-      8190,
-      6370
+      14252,
+      24376
      ],
      "p2": [
-      8190,
-      7280
+      14252,
+      22556
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "1Fw28",
+     "kind": "interior",
+     "p1": [
+      15617,
+      22556
+     ],
+     "p2": [
+      15617,
+      21646
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "1Fw29",
+     "kind": "exterior",
+     "outside": "left",
+     "p1": [
+      16527,
+      24376
+     ],
+     "p2": [
+      16527,
+      15276
      ],
      "height_mm": null,
      "drop_mm": null
@@ -279,119 +432,35 @@
    ],
    "openings": [
     {
-     "id": "1F-o1",
-     "wall": "1F-e1",
-     "type": "window_sliding",
-     "from_mm": 455,
-     "width_mm": 2550,
-     "height_mm": 2000,
-     "sill_mm": 0,
+     "id": "1Fo1",
+     "wall": "1Fw1",
+     "type": "window_fix",
+     "from_mm": 3707,
+     "width_mm": 1235,
+     "height_mm": 400,
+     "sill_mm": 2020,
      "code": null,
      "hinge": null,
      "side": null
     },
     {
-     "id": "1F-o2",
-     "wall": "1F-e1",
-     "type": "window_sliding",
-     "from_mm": 3640,
-     "width_mm": 1690,
-     "height_mm": 1100,
-     "sill_mm": 900,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "1F-o3",
-     "wall": "1F-e1",
-     "type": "entrance",
-     "from_mm": 7735,
-     "width_mm": 910,
-     "height_mm": null,
-     "sill_mm": null,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "1F-o4",
-     "wall": "1F-e2",
-     "type": "window_vertical",
-     "from_mm": 4095,
-     "width_mm": 640,
-     "height_mm": 900,
-     "sill_mm": 1600,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "1F-o5",
-     "wall": "1F-e3",
-     "type": "window_vertical",
-     "from_mm": 2410,
-     "width_mm": 640,
-     "height_mm": 900,
-     "sill_mm": 1100,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "1F-o6",
-     "wall": "1F-e3",
-     "type": "window_vertical",
-     "from_mm": 4230,
-     "width_mm": 640,
-     "height_mm": 900,
-     "sill_mm": 1100,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "1F-o7",
-     "wall": "1F-e3",
-     "type": "window_sliding",
-     "from_mm": 6500,
-     "width_mm": 1690,
-     "height_mm": 1100,
-     "sill_mm": 900,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "1F-o8",
-     "wall": "1F-e4",
-     "type": "window_sliding",
-     "from_mm": 520,
-     "width_mm": 1690,
-     "height_mm": 1100,
-     "sill_mm": 900,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "1F-o9",
-     "wall": "1F-e4",
-     "type": "window_sliding",
-     "from_mm": 4225,
-     "width_mm": 1690,
-     "height_mm": 1100,
-     "sill_mm": 900,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "1F-o10",
-     "wall": "1F-i1",
-     "type": "swing",
-     "from_mm": 2000,
+     "id": "1Fo2",
+     "wall": "1Fw1",
+     "type": "window_horizontal",
+     "from_mm": 5979,
      "width_mm": 780,
+     "height_mm": 500,
+     "sill_mm": 1300,
+     "code": null,
+     "hinge": null,
+     "side": null
+    },
+    {
+     "id": "1Fo3",
+     "wall": "1Fw2",
+     "type": "double_swing",
+     "from_mm": 88,
+     "width_mm": 734,
      "height_mm": null,
      "sill_mm": null,
      "code": null,
@@ -399,47 +468,107 @@
      "side": null
     },
     {
-     "id": "1F-o11",
-     "wall": "1F-i2",
-     "type": "pass_through",
-     "from_mm": 455,
-     "width_mm": 910,
-     "height_mm": null,
-     "sill_mm": null,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "1F-o12",
-     "wall": "1F-i4",
+     "id": "1Fo4",
+     "wall": "1Fw4",
      "type": "swing",
-     "from_mm": 65,
-     "width_mm": 780,
-     "height_mm": null,
+     "from_mm": 1456,
+     "width_mm": 727,
+     "height_mm": 2400,
+     "sill_mm": null,
+     "code": null,
+     "hinge": "p2",
+     "side": null
+    },
+    {
+     "id": "1Fo5",
+     "wall": "1Fw4",
+     "type": "swing",
+     "from_mm": 5097,
+     "width_mm": 727,
+     "height_mm": 2400,
+     "sill_mm": null,
+     "code": null,
+     "hinge": "p2",
+     "side": null
+    },
+    {
+     "id": "1Fo6",
+     "wall": "1Fw6",
+     "type": "double_swing",
+     "from_mm": 91,
+     "width_mm": 727,
+     "height_mm": 2400,
      "sill_mm": null,
      "code": null,
      "hinge": null,
      "side": null
     },
     {
-     "id": "1F-o13",
-     "wall": "1F-i6",
+     "id": "1Fo7",
+     "wall": "1Fw7",
+     "type": "double_swing",
+     "from_mm": 1909,
+     "width_mm": 730,
+     "height_mm": 2400,
+     "sill_mm": null,
+     "code": null,
+     "hinge": null,
+     "side": null
+    },
+    {
+     "id": "1Fo8",
+     "wall": "1Fw9",
      "type": "sliding_in_wall",
-     "from_mm": 2660,
-     "width_mm": 780,
-     "height_mm": null,
+     "from_mm": 822,
+     "width_mm": 677,
+     "height_mm": 2400,
      "sill_mm": null,
      "code": null,
      "hinge": null,
      "side": null
     },
     {
-     "id": "1F-o14",
-     "wall": "1F-i8",
+     "id": "1Fo9",
+     "wall": "1Fw9",
+     "type": "sliding_in_wall",
+     "from_mm": 2776,
+     "width_mm": 773,
+     "height_mm": 2400,
+     "sill_mm": null,
+     "code": null,
+     "hinge": "p2",
+     "side": null
+    },
+    {
+     "id": "1Fo10",
+     "wall": "1Fw10",
      "type": "folding_2",
-     "from_mm": 790,
-     "width_mm": 780,
+     "from_mm": 91,
+     "width_mm": 1637,
+     "height_mm": 2400,
+     "sill_mm": null,
+     "code": null,
+     "hinge": "p2",
+     "side": null
+    },
+    {
+     "id": "1Fo11",
+     "wall": "1Fw11",
+     "type": "sliding_in_wall",
+     "from_mm": 138,
+     "width_mm": 1647,
+     "height_mm": 2400,
+     "sill_mm": null,
+     "code": null,
+     "hinge": null,
+     "side": null
+    },
+    {
+     "id": "1Fo12",
+     "wall": "1Fw12",
+     "type": "entrance",
+     "from_mm": 193,
+     "width_mm": 981,
      "height_mm": null,
      "sill_mm": null,
      "code": null,
@@ -447,11 +576,131 @@
      "side": null
     },
     {
-     "id": "1F-o15",
-     "wall": "1F-i9",
-     "type": "sliding_2",
+     "id": "1Fo13",
+     "wall": "1Fw13",
+     "type": "sliding_in_wall",
+     "from_mm": 88,
+     "width_mm": 571,
+     "height_mm": 2400,
+     "sill_mm": null,
+     "code": null,
+     "hinge": null,
+     "side": null
+    },
+    {
+     "id": "1Fo14",
+     "wall": "1Fw14",
+     "type": "window_fix",
+     "from_mm": 2342,
+     "width_mm": 1235,
+     "height_mm": 970,
+     "sill_mm": 883,
+     "code": null,
+     "hinge": null,
+     "side": null
+    },
+    {
+     "id": "1Fo15",
+     "wall": "1Fw14",
+     "type": "window_vertical",
+     "from_mm": 3704,
+     "width_mm": 783,
+     "height_mm": 970,
+     "sill_mm": 883,
+     "code": null,
+     "hinge": "p1",
+     "side": null
+    },
+    {
+     "id": "1Fo16",
+     "wall": "1Fw14",
+     "type": "swing",
+     "from_mm": 5867,
+     "width_mm": 891,
+     "height_mm": null,
+     "sill_mm": null,
+     "code": null,
+     "hinge": "p2",
+     "side": null
+    },
+    {
+     "id": "1Fo16f",
+     "wall": "1Fw14",
+     "type": "window_fix",
+     "from_mm": 5072,
+     "width_mm": 795,
+     "height_mm": 2000,
+     "sill_mm": 0,
+     "code": null,
+     "hinge": null,
+     "side": null
+    },
+    {
+     "id": "1Fo17",
+     "wall": "1Fw18",
+     "type": "double_swing",
+     "from_mm": 88,
+     "width_mm": 734,
+     "height_mm": 2400,
+     "sill_mm": null,
+     "code": null,
+     "hinge": null,
+     "side": null
+    },
+    {
+     "id": "1Fo18",
+     "wall": "1Fw20",
+     "type": "sliding_in_wall",
+     "from_mm": 1054,
+     "width_mm": 677,
+     "height_mm": 2400,
+     "sill_mm": null,
+     "code": null,
+     "hinge": "p2",
+     "side": null
+    },
+    {
+     "id": "1Fo19",
+     "wall": "1Fw23",
+     "type": "sliding_in_wall",
+     "from_mm": 987,
+     "width_mm": 744,
+     "height_mm": 2400,
+     "sill_mm": null,
+     "code": null,
+     "hinge": null,
+     "side": null
+    },
+    {
+     "id": "1Fo20",
+     "wall": "1Fw26",
+     "type": "swing",
+     "from_mm": 88,
+     "width_mm": 734,
+     "height_mm": 2400,
+     "sill_mm": null,
+     "code": null,
+     "hinge": "p1",
+     "side": null
+    },
+    {
+     "id": "1Fo21",
+     "wall": "1Fw26",
+     "type": "sliding_in_wall",
+     "from_mm": 1912,
+     "width_mm": 1588,
+     "height_mm": 2400,
+     "sill_mm": null,
+     "code": null,
+     "hinge": null,
+     "side": null
+    },
+    {
+     "id": "1Fo22",
+     "wall": "1Fw27",
+     "type": "folding_2",
      "from_mm": 910,
-     "width_mm": 1820,
+     "width_mm": 801,
      "height_mm": null,
      "sill_mm": null,
      "code": null,
@@ -459,13 +708,13 @@
      "side": null
     },
     {
-     "id": "1F-o16",
-     "wall": "1F-i13",
-     "type": "swing",
-     "from_mm": 65,
-     "width_mm": 780,
-     "height_mm": null,
-     "sill_mm": null,
+     "id": "1Fo23",
+     "wall": "1Fw29",
+     "type": "window_horizontal",
+     "from_mm": 3704,
+     "width_mm": 1235,
+     "height_mm": 970,
+     "sill_mm": 883,
      "code": null,
      "hinge": null,
      "side": null
@@ -473,741 +722,1240 @@
    ],
    "rooms": [
     {
-     "id": "1F-r1",
-     "name": "LDK",
+     "id": "r1",
+     "name": "FCL",
      "seed": [
-      2000,
-      2000
+      9021,
+      23478
      ],
      "floor_level_mm": 0,
      "ceiling_mm": null
     },
     {
-     "id": "1F-r2",
-     "name": "玄関",
-     "seed": [
-      8190,
-      900
-     ],
-     "floor_level_mm": -200,
-     "ceiling_mm": null
-    },
-    {
-     "id": "1F-r3",
-     "name": "シューズクローク",
-     "seed": [
-      6825,
-      900
-     ],
-     "floor_level_mm": -200,
-     "ceiling_mm": null
-    },
-    {
-     "id": "1F-r4",
-     "name": "ホール",
-     "seed": [
-      7735,
-      2300
-     ],
-     "floor_level_mm": 0,
-     "ceiling_mm": null
-    },
-    {
-     "id": "1F-r5",
-     "name": "洋室",
-     "seed": [
-      1820,
-      5900
-     ],
-     "floor_level_mm": 0,
-     "ceiling_mm": null
-    },
-    {
-     "id": "1F-r6",
-     "name": "トイレ",
-     "seed": [
-      6825,
-      4550
-     ],
-     "floor_level_mm": 0,
-     "ceiling_mm": null
-    },
-    {
-     "id": "1F-r7",
-     "name": "洗面脱衣",
-     "seed": [
-      6370,
-      6600
-     ],
-     "floor_level_mm": 0,
-     "ceiling_mm": null
-    },
-    {
-     "id": "1F-r8",
+     "id": "r2",
      "name": "浴室",
      "seed": [
-      4550,
-      6370
+      15392,
+      23478
      ],
      "floor_level_mm": 0,
      "ceiling_mm": null
     },
     {
-     "id": "1F-r9",
-     "name": "収納",
+     "id": "r3",
+     "name": "ランドリールーム",
      "seed": [
-      8645,
-      6825
+      11296,
+      23025
      ],
      "floor_level_mm": 0,
      "ceiling_mm": null
+    },
+    {
+     "id": "r4",
+     "name": "ユーティリティ",
+     "seed": [
+      13343,
+      23025
+     ],
+     "floor_level_mm": 0,
+     "ceiling_mm": null
+    },
+    {
+     "id": "r5",
+     "name": "CL",
+     "seed": [
+      8339,
+      22115
+     ],
+     "floor_level_mm": 0,
+     "ceiling_mm": null
+    },
+    {
+     "id": "r6",
+     "name": "CL",
+     "seed": [
+      10613,
+      22115
+     ],
+     "floor_level_mm": 0,
+     "ceiling_mm": null
+    },
+    {
+     "id": "r7",
+     "name": "WC",
+     "seed": [
+      14253,
+      22115
+     ],
+     "floor_level_mm": 0,
+     "ceiling_mm": null
+    },
+    {
+     "id": "r8",
+     "name": "CL",
+     "seed": [
+      16074,
+      22111
+     ],
+     "floor_level_mm": 0,
+     "ceiling_mm": null
+    },
+    {
+     "id": "r9",
+     "name": "ゲストルーム",
+     "seed": [
+      15164,
+      20295
+     ],
+     "floor_level_mm": 0,
+     "ceiling_mm": null
+    },
+    {
+     "id": "r10",
+     "name": "SCL",
+     "seed": [
+      7884,
+      20066
+     ],
+     "floor_level_mm": 0,
+     "ceiling_mm": null,
+     "points": [
+      [
+       7427,
+       20736
+      ],
+      [
+       7427,
+       19371
+      ],
+      [
+       8336,
+       19371
+      ],
+      [
+       9247,
+       19371
+      ],
+      [
+       9247,
+       20736
+      ]
+     ]
+    },
+    {
+     "id": "r11",
+     "name": "ホール",
+     "seed": [
+      9250,
+      18932
+     ],
+     "floor_level_mm": 0,
+     "ceiling_mm": null,
+     "points": [
+      [
+       9247,
+       22556
+      ],
+      [
+       9247,
+       21646
+      ],
+      [
+       7427,
+       21646
+      ],
+      [
+       7427,
+       20736
+      ],
+      [
+       9247,
+       20736
+      ],
+      [
+       9247,
+       19371
+      ],
+      [
+       8336,
+       19371
+      ],
+      [
+       8336,
+       19318
+      ],
+      [
+       8336,
+       18916
+      ],
+      [
+       8791,
+       18464
+      ],
+      [
+       10104,
+       18464
+      ],
+      [
+       10157,
+       18464
+      ],
+      [
+       10157,
+       20736
+      ],
+      [
+       13797,
+       20736
+      ],
+      [
+       13797,
+       21646
+      ],
+      [
+       13797,
+       22556
+      ],
+      [
+       12887,
+       22556
+      ],
+      [
+       12887,
+       21646
+      ],
+      [
+       12887,
+       22556
+      ],
+      [
+       12432,
+       22556
+      ],
+      [
+       11067,
+       22556
+      ],
+      [
+       11067,
+       21646
+      ],
+      [
+       10157,
+       21646
+      ],
+      [
+       10157,
+       22556
+      ]
+     ]
+    },
+    {
+     "id": "r12",
+     "name": "玄関",
+     "seed": [
+      8111,
+      18475
+     ],
+     "floor_level_mm": -200,
+     "ceiling_mm": null,
+     "points": [
+      [
+       7427,
+       19371
+      ],
+      [
+       7427,
+       17551
+      ],
+      [
+       8792,
+       17551
+      ],
+      [
+       10157,
+       17551
+      ],
+      [
+       10157,
+       18464
+      ],
+      [
+       10104,
+       18464
+      ],
+      [
+       8791,
+       18464
+      ],
+      [
+       8336,
+       18916
+      ],
+      [
+       8336,
+       19318
+      ],
+      [
+       8336,
+       19371
+      ]
+     ]
+    },
+    {
+     "id": "r13",
+     "name": "LDK",
+     "seed": [
+      13343,
+      18022
+     ],
+     "floor_level_mm": 0,
+     "ceiling_mm": 2700,
+     "points": [
+      [
+       10157,
+       20736
+      ],
+      [
+       10157,
+       18464
+      ],
+      [
+       10157,
+       17551
+      ],
+      [
+       10157,
+       16186
+      ],
+      [
+       10157,
+       15276
+      ],
+      [
+       16527,
+       15276
+      ],
+      [
+       16527,
+       18916
+      ],
+      [
+       13797,
+       18916
+      ],
+      [
+       13797,
+       20736
+      ]
+     ]
+    },
+    {
+     "id": "r14",
+     "name": "パントリー",
+     "seed": [
+      9476,
+      16426
+     ],
+     "floor_level_mm": 0,
+     "ceiling_mm": null,
+     "points": [
+      [
+       8792,
+       17551
+      ],
+      [
+       8792,
+       15276
+      ],
+      [
+       10157,
+       15276
+      ],
+      [
+       10157,
+       16186
+      ],
+      [
+       10157,
+       17551
+      ]
+     ]
+    },
+    {
+     "id": "r15",
+     "name": "",
+     "seed": [
+      12887,
+      23921
+     ],
+     "floor_level_mm": 0,
+     "ceiling_mm": null
+    }
+   ],
+   "outdoor": [
+    {
+     "id": "1Fp1",
+     "kind": "porch",
+     "points": [
+      [
+       7427,
+       17551
+      ],
+      [
+       8792,
+       17551
+      ],
+      [
+       8792,
+       15276
+      ],
+      [
+       7427,
+       15276
+      ]
+     ]
+    },
+    {
+     "id": "1Fp1s",
+     "kind": "step",
+     "points": [
+      [
+       7427,
+       15276
+      ],
+      [
+       8792,
+       15276
+      ],
+      [
+       8792,
+       14976
+      ],
+      [
+       7427,
+       14976
+      ]
+     ]
     }
    ],
    "fixtures": [
     {
-     "id": "1F-x1",
+     "id": "1Ff1",
      "kind": "kitchen",
-     "part": null,
      "pos": [
-      4915,
-      5135
+      12206,
+      19375
      ],
-     "rot_deg": 180,
-     "mirror": false,
      "size_mm": [
-      2550,
-      650
+      910,
+      2596
+     ],
+     "rot_deg": 0,
+     "height_mm": null,
+     "back": "n",
+     "parts": [
+      {
+       "kind": "cooktop",
+       "pos": [
+        12058,
+        20200
+       ],
+       "size_mm": [
+        445,
+        656
+       ]
+      },
+      {
+       "kind": "sink",
+       "pos": [
+        12056,
+        18621
+       ],
+       "size_mm": [
+        441,
+        801
+       ]
+      }
      ]
     },
     {
-     "id": "1F-x2",
+     "id": "1Ff2",
      "kind": "ub",
-     "part": null,
      "pos": [
-      4550,
-      6370
+      15390,
+      23466
      ],
-     "rot_deg": 0,
-     "mirror": false,
      "size_mm": [
-      1685,
+      2125,
       1670
-     ]
-    },
-    {
-     "id": "1F-x3",
-     "kind": "vanity",
-     "part": null,
-     "pos": [
-      5960,
-      5735
      ],
      "rot_deg": 0,
-     "mirror": false,
-     "size_mm": [
-      750,
-      550
+     "height_mm": null,
+     "back": "n",
+     "parts": [
+      {
+       "kind": "tub",
+       "pos": [
+        16046,
+        23421
+       ],
+       "size_mm": [
+        702,
+        1446
+       ]
+      }
      ]
     },
     {
-     "id": "1F-x4",
+     "id": "1Ff3",
      "kind": "toilet",
-     "part": null,
      "pos": [
-      6825,
-      5110
+      14940,
+      22139
      ],
-     "rot_deg": 180,
-     "mirror": false,
      "size_mm": [
-      400,
-      700
+      720,
+      554
+     ],
+     "rot_deg": 0,
+     "height_mm": null,
+     "back": "e",
+     "parts": []
+    },
+    {
+     "id": "1Ff4",
+     "kind": "vanity",
+     "pos": [
+      11977,
+      22227
+     ],
+     "size_mm": [
+      1679,
+      533
+     ],
+     "rot_deg": 0,
+     "height_mm": null,
+     "back": "n",
+     "parts": [
+      {
+       "kind": "basin",
+       "pos": [
+        11591,
+        22251
+       ],
+       "size_mm": [
+        568,
+        483
+       ]
+      }
      ]
+    },
+    {
+     "id": "1Ff5",
+     "kind": "vanity",
+     "pos": [
+      11365,
+      24048
+     ],
+     "size_mm": [
+      497,
+      527
+     ],
+     "rot_deg": 0,
+     "height_mm": null,
+     "back": "n",
+     "parts": [
+      {
+       "kind": "basin",
+       "pos": [
+        11365,
+        24005
+       ],
+       "size_mm": [
+        497,
+        441
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1Ft1",
+     "kind": "dining",
+     "pos": [
+      12208,
+      17177
+     ],
+     "size_mm": [
+      857,
+      1799
+     ],
+     "rot_deg": 0,
+     "height_mm": null
+    },
+    {
+     "id": "1Ft2",
+     "kind": "sofa3",
+     "pos": [
+      14025,
+      17099
+     ],
+     "size_mm": [
+      801,
+      1799
+     ],
+     "rot_deg": 0,
+     "height_mm": null,
+     "back": "w"
+    },
+    {
+     "id": "1Ft3",
+     "kind": "fridge",
+     "pos": [
+      10605,
+      20281
+     ],
+     "size_mm": [
+      727,
+      684
+     ],
+     "rot_deg": 0,
+     "height_mm": null
+    },
+    {
+     "id": "1Ft4",
+     "kind": "washer",
+     "pos": [
+      11996,
+      23835
+     ],
+     "size_mm": [
+      547,
+      702
+     ],
+     "rot_deg": 0,
+     "height_mm": null
+    },
+    {
+     "id": "1Ft5",
+     "kind": "genkan_tall",
+     "pos": [
+      9904,
+      18055
+     ],
+     "size_mm": [
+      399,
+      903
+     ],
+     "rot_deg": 0,
+     "height_mm": null
+    },
+    {
+     "id": "1Ft6",
+     "kind": "counter",
+     "pos": [
+      10433,
+      18523
+     ],
+     "size_mm": [
+      448,
+      2699
+     ],
+     "rot_deg": 0,
+     "height_mm": null
+    },
+    {
+     "id": "1Ft7",
+     "kind": "shelf",
+     "pos": [
+      9068,
+      16357
+     ],
+     "size_mm": [
+      455,
+      681
+     ],
+     "rot_deg": 0,
+     "height_mm": null
+    },
+    {
+     "id": "1Ft8",
+     "kind": "shelf",
+     "pos": [
+      9068,
+      15674
+     ],
+     "size_mm": [
+      455,
+      684
+     ],
+     "rot_deg": 0,
+     "height_mm": null
+    },
+    {
+     "id": "1Ft9",
+     "kind": "shelf",
+     "pos": [
+      10384,
+      23573
+     ],
+     "size_mm": [
+      349,
+      501
+     ],
+     "rot_deg": 0,
+     "height_mm": null
+    },
+    {
+     "id": "1Ft10",
+     "kind": "shelf",
+     "pos": [
+      10384,
+      24072
+     ],
+     "size_mm": [
+      349,
+      497
+     ],
+     "rot_deg": 0,
+     "height_mm": null
+    },
+    {
+     "id": "1Ft11",
+     "kind": "genkan_tall",
+     "pos": [
+      7846,
+      20510
+     ],
+     "size_mm": [
+      734,
+      353
+     ],
+     "rot_deg": 0,
+     "height_mm": null
+    },
+    {
+     "id": "1Ft12",
+     "kind": "genkan_tall",
+     "pos": [
+      8578,
+      20510
+     ],
+     "size_mm": [
+      730,
+      353
+     ],
+     "rot_deg": 0,
+     "height_mm": null
+    },
+    {
+     "id": "1Ft13",
+     "kind": "genkan_tall",
+     "pos": [
+      9068,
+      19879
+     ],
+     "size_mm": [
+      250,
+      910
+     ],
+     "rot_deg": 0,
+     "height_mm": null
+    },
+    {
+     "id": "1Ft14",
+     "kind": "shelf",
+     "pos": [
+      10612,
+      22105
+     ],
+     "size_mm": [
+      804,
+      296
+     ],
+     "rot_deg": 0,
+     "height_mm": null
     }
    ],
-   "storage": [],
    "stairs": [
     {
-     "id": "s1",
-     "start": [
-      8190,
-      2730
-     ],
+     "id": "1Fs1",
      "cells": [
       {
        "at": [
-        8190,
-        2730
+        8336,
+        20740
        ],
        "kind": "straight",
-       "steps": 14,
-       "len": 3640,
+       "steps": 4,
+       "len": 910,
+       "dir": [
+        -1,
+        0
+       ],
+       "out": [
+        -1,
+        0
+       ]
+      },
+      {
+       "at": [
+        7426,
+        20740
+       ],
+       "kind": "winder2",
+       "dir": [
+        -1,
+        0
+       ],
+       "out": [
+        0,
+        1
+       ]
+      },
+      {
+       "at": [
+        7426,
+        21643
+       ],
+       "kind": "winder2",
        "dir": [
         0,
         1
        ],
-       "rail": "right"
+       "out": [
+        1,
+        0
+       ]
+      },
+      {
+       "at": [
+        8336,
+        21643
+       ],
+       "kind": "straight",
+       "steps": 6,
+       "len": 1365,
+       "dir": [
+        1,
+        0
+       ],
+       "out": [
+        1,
+        0
+       ]
       }
      ]
     }
    ],
-   "furniture": [
-    {
-     "id": "1F-x1",
-     "kind": "fridge",
-     "part": null,
-     "pos": [
-      6020,
-      4150
-     ],
-     "rot_deg": 0,
-     "mirror": false,
-     "size_mm": [
-      700,
-      700
-     ]
-    },
-    {
-     "id": "1F-x2",
-     "kind": "washer",
-     "part": null,
-     "pos": [
-      6860,
-      5790
-     ],
-     "rot_deg": 0,
-     "mirror": false,
-     "size_mm": [
-      640,
-      640
-     ]
-    },
-    {
-     "id": "1F-x3",
-     "kind": "dining",
-     "part": null,
-     "pos": [
-      4300,
-      3200
-     ],
-     "rot_deg": 0,
-     "mirror": false,
-     "size_mm": [
-      1350,
-      800
-     ]
-    },
-    {
-     "id": "1F-x4",
-     "kind": "sofa3",
-     "part": null,
-     "pos": [
-      1800,
-      2300
-     ],
-     "rot_deg": 180,
-     "mirror": false,
-     "size_mm": [
-      2000,
-      850
-     ]
-    }
-   ],
-   "roofs": [],
+   "voids": [],
    "ceilings": [],
-   "outdoor": [
-    {
-     "id": "porch1",
-     "kind": "porch",
-     "points": [
-      [
-       7280,
-       -1365
-      ],
-      [
-       9100,
-       -1365
-      ],
-      [
-       9100,
-       0
-      ],
-      [
-       7280,
-       0
-      ]
-     ]
-    },
-    {
-     "id": "step1",
-     "kind": "step",
-     "points": [
-      [
-       7280,
-       -1665
-      ],
-      [
-       9100,
-       -1665
-      ],
-      [
-       9100,
-       -1365
-      ],
-      [
-       7280,
-       -1365
-      ]
-     ]
-    }
-   ],
-   "notes": []
+   "floor_height_mm": 3200
   },
   {
    "id": "2F",
-   "level_mm": 2900,
-   "floor_height_mm": 2900,
    "walls": [
     {
-     "id": "2F-e1",
+     "id": "2Fw1",
      "kind": "exterior",
+     "outside": "left",
      "p1": [
-      0,
-      0
+      7427,
+      24376
      ],
      "p2": [
-      9100,
-      0
+      13342,
+      24376
      ],
      "height_mm": null,
-     "drop_mm": null,
-     "outside": "right"
+     "drop_mm": null
     },
     {
-     "id": "2F-e2",
+     "id": "2Fw2",
      "kind": "exterior",
+     "outside": "left",
      "p1": [
-      9100,
-      0
+      7427,
+      22556
      ],
      "p2": [
-      9100,
-      7280
+      7882,
+      22556
      ],
      "height_mm": null,
-     "drop_mm": null,
-     "outside": "right"
+     "drop_mm": null
     },
     {
-     "id": "2F-e3",
+     "id": "2Fw3",
+     "kind": "interior",
+     "p1": [
+      7882,
+      22556
+     ],
+     "p2": [
+      10612,
+      22556
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "2Fw4",
+     "kind": "interior",
+     "p1": [
+      9247,
+      21646
+     ],
+     "p2": [
+      9702,
+      21646
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "2Fw5",
+     "kind": "interior",
+     "p1": [
+      7427,
+      20736
+     ],
+     "p2": [
+      9702,
+      20736
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "2Fw6",
+     "kind": "interior",
+     "p1": [
+      10612,
+      20736
+     ],
+     "p2": [
+      13342,
+      20736
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "2Fw7",
+     "kind": "interior",
+     "p1": [
+      9702,
+      19371
+     ],
+     "p2": [
+      11067,
+      19371
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "2Fw8",
+     "kind": "interior",
+     "p1": [
+      9702,
+      18461
+     ],
+     "p2": [
+      11067,
+      18461
+     ],
+     "height_mm": null,
+     "drop_mm": null
+    },
+    {
+     "id": "2Fw9",
      "kind": "exterior",
+     "outside": "right",
      "p1": [
-      9100,
-      7280
+      7427,
+      17096
      ],
      "p2": [
-      0,
-      7280
+      13342,
+      17096
      ],
      "height_mm": null,
-     "drop_mm": null,
-     "outside": "right"
+     "drop_mm": null
     },
     {
-     "id": "2F-e4",
+     "id": "2Fw10",
      "kind": "exterior",
+     "outside": "right",
      "p1": [
-      0,
-      7280
+      7427,
+      22556
      ],
      "p2": [
-      0,
-      0
-     ],
-     "height_mm": null,
-     "drop_mm": null,
-     "outside": "right"
-    },
-    {
-     "id": "2F-j1",
-     "kind": "interior",
-     "p1": [
-      0,
-      3640
-     ],
-     "p2": [
-      6370,
-      3640
+      7427,
+      17096
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "2F-j2",
-     "kind": "interior",
+     "id": "2Fw11",
+     "kind": "exterior",
+     "outside": "right",
      "p1": [
-      3640,
-      0
+      7882,
+      24376
      ],
      "p2": [
-      3640,
-      3640
+      7882,
+      22556
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "2F-j3",
+     "id": "2Fw12",
      "kind": "interior",
      "p1": [
-      6370,
-      0
+      9247,
+      21646
      ],
      "p2": [
-      6370,
-      3640
+      9247,
+      20736
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "2F-j4",
+     "id": "2Fw13",
      "kind": "interior",
      "p1": [
-      6370,
-      2730
+      9702,
+      20736
      ],
      "p2": [
-      9100,
-      2730
+      9702,
+      17096
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "2F-j5",
+     "id": "2Fw14",
      "kind": "interior",
      "p1": [
-      2730,
-      3640
+      10385,
+      18461
      ],
      "p2": [
-      2730,
-      4550
+      10385,
+      17096
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "2F-j6",
+     "id": "2Fw15",
      "kind": "interior",
      "p1": [
-      0,
-      4550
+      10612,
+      24376
      ],
      "p2": [
-      7280,
-      4550
+      10612,
+      23921
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "2F-j7",
+     "id": "2Fw16",
      "kind": "interior",
      "p1": [
-      3640,
-      4550
+      10612,
+      23011
      ],
      "p2": [
-      3640,
-      7280
+      10612,
+      20736
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "2F-j8",
+     "id": "2Fw17",
      "kind": "interior",
      "p1": [
-      4550,
-      4550
+      11067,
+      20736
      ],
      "p2": [
-      4550,
-      7280
+      11067,
+      17096
      ],
      "height_mm": null,
      "drop_mm": null
     },
     {
-     "id": "2F-j9",
-     "kind": "interior",
+     "id": "2Fw18",
+     "kind": "exterior",
+     "outside": "left",
      "p1": [
-      3640,
-      6370
+      13342,
+      24376
      ],
      "p2": [
-      4550,
-      6370
+      13342,
+      17096
      ],
      "height_mm": null,
-     "drop_mm": null
-    },
-    {
-     "id": "2F-j10",
-     "kind": "interior",
-     "p1": [
-      7280,
-      4550
-     ],
-     "p2": [
-      7280,
-      7280
-     ],
-     "height_mm": null,
-     "drop_mm": null
-    },
-    {
-     "id": "2F-g1",
-     "kind": "koshikabe",
-     "p1": [
-      8190,
-      2730
-     ],
-     "p2": [
-      8190,
-      6370
-     ],
-     "height_mm": 1100,
      "drop_mm": null
     }
    ],
    "openings": [
     {
-     "id": "2F-o1",
-     "wall": "2F-e1",
-     "type": "window_sliding",
-     "from_mm": 910,
-     "width_mm": 1690,
-     "height_mm": 1100,
-     "sill_mm": 900,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o2",
-     "wall": "2F-e1",
-     "type": "window_sliding",
-     "from_mm": 4160,
-     "width_mm": 1690,
-     "height_mm": 1100,
-     "sill_mm": 900,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o3",
-     "wall": "2F-e1",
-     "type": "window_sliding",
-     "from_mm": 6890,
-     "width_mm": 1690,
-     "height_mm": 1100,
-     "sill_mm": 900,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o4",
-     "wall": "2F-e2",
-     "type": "window_vertical",
-     "from_mm": 1045,
-     "width_mm": 640,
-     "height_mm": 900,
-     "sill_mm": 1100,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o5",
-     "wall": "2F-e2",
-     "type": "window_vertical",
-     "from_mm": 4095,
-     "width_mm": 640,
-     "height_mm": 900,
-     "sill_mm": 900,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o6",
-     "wall": "2F-e3",
-     "type": "window_vertical",
-     "from_mm": 560,
-     "width_mm": 640,
-     "height_mm": 900,
-     "sill_mm": 1100,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o7",
-     "wall": "2F-e3",
-     "type": "window_sliding",
-     "from_mm": 2340,
-     "width_mm": 1690,
-     "height_mm": 1100,
-     "sill_mm": 900,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o8",
-     "wall": "2F-e3",
-     "type": "window_sliding",
-     "from_mm": 6500,
-     "width_mm": 1690,
-     "height_mm": 1100,
-     "sill_mm": 900,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o9",
-     "wall": "2F-e4",
-     "type": "window_vertical",
-     "from_mm": 1180,
-     "width_mm": 640,
-     "height_mm": 900,
-     "sill_mm": 1100,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o10",
-     "wall": "2F-e4",
-     "type": "window_vertical",
-     "from_mm": 2860,
-     "width_mm": 640,
-     "height_mm": 900,
-     "sill_mm": 1100,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o11",
-     "wall": "2F-e4",
-     "type": "window_sliding",
-     "from_mm": 4225,
-     "width_mm": 1690,
-     "height_mm": 1100,
-     "sill_mm": 900,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o12",
-     "wall": "2F-j1",
+     "id": "2Fo1",
+     "wall": "2Fw7",
      "type": "swing",
-     "from_mm": 2830,
-     "width_mm": 780,
-     "height_mm": null,
+     "from_mm": 677,
+     "width_mm": 596,
+     "height_mm": 2000,
+     "sill_mm": null,
+     "code": null,
+     "hinge": "p2",
+     "side": null
+    },
+    {
+     "id": "2Fo2",
+     "wall": "2Fw9",
+     "type": "window_horizontal",
+     "from_mm": 4617,
+     "width_mm": 1231,
+     "height_mm": 970,
+     "sill_mm": 1230,
+     "code": null,
+     "hinge": null,
+     "side": null
+    },
+    {
+     "id": "2Fo3",
+     "wall": "2Fw10",
+     "type": "window_fix",
+     "from_mm": 522,
+     "width_mm": 1235,
+     "height_mm": 770,
+     "sill_mm": 1430,
+     "code": null,
+     "hinge": null,
+     "side": null
+    },
+    {
+     "id": "2Fo4",
+     "wall": "2Fw10",
+     "type": "window_fix",
+     "from_mm": 1883,
+     "width_mm": 1235,
+     "height_mm": 770,
+     "sill_mm": 1430,
+     "code": null,
+     "hinge": null,
+     "side": null
+    },
+    {
+     "id": "2Fo5",
+     "wall": "2Fw10",
+     "type": "window_horizontal",
+     "from_mm": 3252,
+     "width_mm": 1231,
+     "height_mm": 770,
+     "sill_mm": 1430,
+     "code": null,
+     "hinge": null,
+     "side": null
+    },
+    {
+     "id": "2Fo6",
+     "wall": "2Fw13",
+     "type": "swing",
+     "from_mm": 88,
+     "width_mm": 734,
+     "height_mm": 2000,
+     "sill_mm": null,
+     "code": null,
+     "hinge": "p1",
+     "side": null
+    },
+    {
+     "id": "2Fo7",
+     "wall": "2Fw13",
+     "type": "folding_2",
+     "from_mm": 2367,
+     "width_mm": 1185,
+     "height_mm": 2200,
      "sill_mm": null,
      "code": null,
      "hinge": null,
      "side": null
     },
     {
-     "id": "2F-o13",
-     "wall": "2F-j1",
+     "id": "2Fo8",
+     "wall": "2Fw16",
+     "type": "sliding_in_wall",
+     "from_mm": 543,
+     "width_mm": 776,
+     "height_mm": 2000,
+     "sill_mm": null,
+     "code": null,
+     "hinge": "p1",
+     "side": null
+    },
+    {
+     "id": "2Fo9",
+     "wall": "2Fw17",
      "type": "swing",
-     "from_mm": 5460,
-     "width_mm": 780,
-     "height_mm": null,
+     "from_mm": 88,
+     "width_mm": 734,
+     "height_mm": 2000,
+     "sill_mm": null,
+     "code": null,
+     "hinge": "p1",
+     "side": null
+    },
+    {
+     "id": "2Fo10",
+     "wall": "2Fw17",
+     "type": "folding_2",
+     "from_mm": 2367,
+     "width_mm": 1185,
+     "height_mm": 2200,
      "sill_mm": null,
      "code": null,
      "hinge": null,
      "side": null
     },
     {
-     "id": "2F-o14",
-     "wall": "2F-j1",
-     "type": "swing",
-     "from_mm": 455,
-     "width_mm": 780,
-     "height_mm": null,
-     "sill_mm": null,
+     "id": "2Fo11",
+     "wall": "2Fw18",
+     "type": "window_horizontal",
+     "from_mm": 973,
+     "width_mm": 1235,
+     "height_mm": 400,
+     "sill_mm": 2020,
      "code": null,
      "hinge": null,
      "side": null
     },
     {
-     "id": "2F-o15",
-     "wall": "2F-j4",
-     "type": "swing",
-     "from_mm": 100,
-     "width_mm": 780,
-     "height_mm": null,
-     "sill_mm": null,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o16",
-     "wall": "2F-j6",
-     "type": "swing",
-     "from_mm": 2730,
-     "width_mm": 780,
-     "height_mm": null,
-     "sill_mm": null,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o17",
-     "wall": "2F-j6",
-     "type": "swing",
-     "from_mm": 3705,
-     "width_mm": 780,
-     "height_mm": null,
-     "sill_mm": null,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o18",
-     "wall": "2F-j6",
-     "type": "swing",
-     "from_mm": 5560,
-     "width_mm": 780,
-     "height_mm": null,
-     "sill_mm": null,
-     "code": null,
-     "hinge": null,
-     "side": null
-    },
-    {
-     "id": "2F-o19",
-     "wall": "2F-j8",
-     "type": "swing",
-     "from_mm": 1885,
-     "width_mm": 780,
-     "height_mm": null,
-     "sill_mm": null,
+     "id": "2Fo12",
+     "wall": "2Fw18",
+     "type": "window_horizontal",
+     "from_mm": 2342,
+     "width_mm": 1235,
+     "height_mm": 400,
+     "sill_mm": 2020,
      "code": null,
      "hinge": null,
      "side": null
@@ -1215,136 +1963,241 @@
    ],
    "rooms": [
     {
-     "id": "2F-r1",
-     "name": "主寝室",
+     "id": "r1",
+     "name": "WCL",
      "seed": [
-      1820,
-      1820
+      9251,
+      23478
      ],
      "floor_level_mm": 0,
-     "ceiling_mm": null
+     "ceiling_mm": null,
+     "points": [
+      [
+       7882,
+       24376
+      ],
+      [
+       7882,
+       22556
+      ],
+      [
+       10612,
+       22556
+      ],
+      [
+       10612,
+       23011
+      ],
+      [
+       10612,
+       23921
+      ],
+      [
+       10612,
+       24376
+      ]
+     ]
     },
     {
-     "id": "2F-r2",
-     "name": "洋室1",
+     "id": "r2",
+     "name": "寝室",
      "seed": [
-      5005,
-      1820
+      11982,
+      22568
      ],
      "floor_level_mm": 0,
-     "ceiling_mm": null
+     "ceiling_mm": null,
+     "points": [
+      [
+       10612,
+       24376
+      ],
+      [
+       10612,
+       23921
+      ],
+      [
+       10612,
+       23011
+      ],
+      [
+       10612,
+       22556
+      ],
+      [
+       10612,
+       20736
+      ],
+      [
+       11067,
+       20736
+      ],
+      [
+       13342,
+       20736
+      ],
+      [
+       13342,
+       24376
+      ]
+     ]
     },
     {
-     "id": "2F-r3",
-     "name": "洋室2",
-     "seed": [
-      7735,
-      1365
-     ],
-     "floor_level_mm": 0,
-     "ceiling_mm": null
-    },
-    {
-     "id": "2F-r4",
-     "name": "WIC",
-     "seed": [
-      1365,
-      4095
-     ],
-     "floor_level_mm": 0,
-     "ceiling_mm": null
-    },
-    {
-     "id": "2F-r5",
+     "id": "r3",
      "name": "ホール",
      "seed": [
-      7735,
-      4000
+      10159,
+      20977
      ],
      "floor_level_mm": 0,
      "ceiling_mm": null
     },
     {
-     "id": "2F-r6",
-     "name": "洋室3",
+     "id": "r4",
+     "name": "寝室",
      "seed": [
-      1820,
-      5900
+      8568,
+      18932
      ],
      "floor_level_mm": 0,
      "ceiling_mm": null
     },
     {
-     "id": "2F-r7",
-     "name": "トイレ",
+     "id": "r5",
+     "name": "WC",
      "seed": [
-      4095,
-      5460
+      10386,
+      18932
      ],
      "floor_level_mm": 0,
      "ceiling_mm": null
     },
     {
-     "id": "2F-r8",
-     "name": "収納",
+     "id": "r6",
+     "name": "寝室",
      "seed": [
-      4095,
-      6825
+      12206,
+      18932
      ],
      "floor_level_mm": 0,
      "ceiling_mm": null
     },
     {
-     "id": "2F-r9",
-     "name": "書斎",
+     "id": "r7",
+     "name": "CL",
      "seed": [
-      5915,
-      5915
+      10047,
+      17793
+     ],
+     "floor_level_mm": 0,
+     "ceiling_mm": null
+    },
+    {
+     "id": "r8",
+     "name": "CL",
+     "seed": [
+      10729,
+      17793
      ],
      "floor_level_mm": 0,
      "ceiling_mm": null
     }
    ],
+   "outdoor": [],
    "fixtures": [
     {
-     "id": "2F-x1",
+     "id": "2Ff1",
      "kind": "toilet",
-     "part": null,
      "pos": [
-      4095,
-      6020
+      10153,
+      18916
      ],
-     "rot_deg": 180,
-     "mirror": false,
      "size_mm": [
-      400,
-      700
-     ]
-    }
-   ],
-   "storage": [],
-   "stairs": [],
-   "furniture": [
-    {
-     "id": "2F-x1",
-     "kind": "bed_d",
-     "part": null,
-     "pos": [
-      1820,
-      2665
+      713,
+      416
      ],
      "rot_deg": 0,
-     "mirror": false,
+     "height_mm": null,
+     "back": "w",
+     "parts": []
+    },
+    {
+     "id": "2Ff2",
+     "kind": "vanity",
+     "pos": [
+      9538,
+      21191
+     ],
      "size_mm": [
-      1400,
-      1950
+      448,
+      748
+     ],
+     "rot_deg": 0,
+     "height_mm": null,
+     "back": "w",
+     "parts": [
+      {
+       "kind": "basin",
+       "pos": [
+        9566,
+        21191
+       ],
+       "size_mm": [
+        307,
+        670
+       ]
+      }
      ]
+    },
+    {
+     "id": "2Ft1",
+     "kind": "bed",
+     "pos": [
+      12099,
+      23697
+     ],
+     "size_mm": [
+      2000,
+      1050
+     ],
+     "rot_deg": 0,
+     "height_mm": null
+    },
+    {
+     "id": "2Ft2",
+     "kind": "bed",
+     "pos": [
+      12099,
+      22558
+     ],
+     "size_mm": [
+      2000,
+      1048
+     ],
+     "rot_deg": 0,
+     "height_mm": null
+    },
+    {
+     "id": "2Ft3",
+     "kind": "bed",
+     "pos": [
+      12097,
+      21415
+     ],
+     "size_mm": [
+      1954,
+      1048
+     ],
+     "rot_deg": 0,
+     "height_mm": null
     }
    ],
-   "roofs": [],
-   "ceilings": [],
-   "outdoor": [],
-   "notes": []
+   "stairs": [],
+   "voids": [],
+   "ceilings": []
   }
- ]
+ ],
+ "editor": {
+  "guides": []
+ }
 }
