@@ -8,9 +8,11 @@
   <meta name="description" content="MIRUIE は、平面図の PDF を開くと 3D になる Web のツールです。歩いて見て、建材を選び、直したい所を伝えられます。">
   <script>
     document.documentElement.classList.add('js');
-    // はじめて来たときだけ、ロゴから家になる動きを流す（?intro を付けると、もう一度見られる）
+    // 新しく開いたときは、ロゴから家になる動きを流す。サイトの中を行き来して戻ったとき（同じタブで一度流したあと・サイトの中のページから来たとき）は流さない
+    // （?intro を付けると、いつでも見られる）
     try {
-      if ((/[?&]intro\b/.test(location.search) || !localStorage.getItem('miruie-intro')) && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var within = sessionStorage.getItem('miruie-intro') || (document.referrer && new URL(document.referrer).origin === location.origin);
+      if ((/[?&]intro\b/.test(location.search) || !within) && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
         document.documentElement.classList.add('intro');
         window.__introT0 = performance.now();
       }
@@ -20,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans+JP:wght@200;300;400;700&display=swap">
-  <script type="module" crossorigin src="./assets/main-DeHSgih3.js"></script>
+  <script type="module" crossorigin src="./assets/main-B8i0FsiV.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/pending-45p7tLgw.js">
   <link rel="stylesheet" crossorigin href="./assets/main-eF5H2ghC.css">
 </head>
@@ -53,7 +55,7 @@
       <button class="go" type="button" data-open>図面を開く</button>
       <a class="sample" href="app.html">サンプルを見る</a>
     </div>
-    <div class="turn" id="turn"><img src="top/house.png" alt="架空の間取りから作った家の 3D" width="731" height="520"></div>
+    <div class="turn" id="turn"><img src="top/house.png" alt="サンプルの家の 3D" width="731" height="520"></div>
   </section>
 
   <main class="wrap">
@@ -117,7 +119,7 @@
   <footer>
     <div class="wrap">
       <p>MIRUIE</p>
-      <p>画面の画像は、すべて架空の間取りです。jw-auto-plan は別の作者による非公式のツールです。各社の商品名は、各社の商標または登録商標です。</p>
+      <p>画面の家は、架空の間取りか、使うことの許可を得た間取りです。jw-auto-plan は別の作者による非公式のツールです。各社の商品名は、各社の商標または登録商標です。</p>
     </div>
   </footer>
 
