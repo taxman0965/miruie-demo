@@ -11,10 +11,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@200;300;400;500;600;700&display=swap">
-  <script type="module" crossorigin src="./assets/app-Bc64_Nz3.js"></script>
+  <script type="module" crossorigin src="./assets/app-qqjWHejU.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/pending-45p7tLgw.js">
-  <link rel="modulepreload" crossorigin href="./assets/interchange-e5LnPAVZ.js">
-  <link rel="stylesheet" crossorigin href="./assets/app-CBppJ8yS.css">
+  <link rel="modulepreload" crossorigin href="./assets/interchange-iQ0LJi3q.js">
+  <link rel="stylesheet" crossorigin href="./assets/app-DHMYkllU.css">
 </head>
 <body>
   <div class="app">
@@ -23,7 +23,6 @@
       <div class="top">
         <div class="brand"><a href="./" title="トップページへ" aria-label="MIRUIE トップページへ"><svg viewBox="0 0 64 36" width="32" height="18" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M30 6H2V34H30"/><path d="M14 6V15M14 23V34M2 22H8"/><path d="M47 2L62 10L47 18L32 10Z"/><path d="M32 10V26L47 34V18M62 10V26L47 34"/></g></svg></a><h1 id="title">読み込み中…</h1></div>
         <div class="actions">
-          <button type="button" id="quickPin" class="act glass pin" aria-pressed="true" hidden>ピンをやめる</button>
           <button type="button" id="menuBtn" class="act glass" aria-expanded="false" aria-label="メニュー"><svg viewBox="0 0 16 12" width="16" height="12" aria-hidden="true"><path d="M0 .5H16M0 6H16M0 11.5H16" fill="none" stroke="currentColor"/></svg><span class="badge" id="badgeMenu" hidden></span></button>
         </div>
       </div>
@@ -121,7 +120,6 @@
     <div class="drawer-actions">
       <button type="button" id="reviewBtn" hidden>読み取りを確認</button>
       <button type="button" id="imageAgain" hidden>壁を指して読み直す</button>
-      <button type="button" id="menuPin">ピンを立てる</button>
       <button type="button" class="printBtn">まとめを印刷・PDF</button>
     </div>
     <nav class="tabs" role="tablist" aria-label="メニュー">
@@ -149,12 +147,6 @@
       <!-- 修正：ピンと、確認が必要なところ -->
       <section class="panel" role="tabpanel" data-panel="fix" hidden>
         <div class="warns" id="warns" hidden></div>
-        <div class="group" id="pinsBox" hidden>
-          <h2>修正のピン</h2>
-          <div class="btns one"><button type="button" id="pinMode" aria-pressed="false">ピンを立てる</button></div>
-          <ol class="pins" id="pins"></ol>
-          <div class="btns one"><button type="button" class="printBtn">まとめを印刷・PDF</button></div>
-        </div>
         <div class="group" id="issuesBox" hidden>
           <h2>図面の読み取りの確認 <span id="issueCount"></span></h2>
           <p class="help">読み取りで自信を持てなかったところです。図面と見比べてください。場所が分かるものは、3D に赤い玉で示します。</p>
