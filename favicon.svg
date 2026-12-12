@@ -1,14 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- MIRUIE のアイコン：紺の角丸の中に、平面図と立体。ロゴ案（4 枚目・右）をもとに描き直した仮のもの -->
-  <rect width="64" height="64" rx="14" fill="#1B2B3F"/>
-  <g transform="translate(6.5 16) scale(0.455)">
-    <g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter">
-      <path d="M60 18H6V62H60V47"/>
-      <path d="M30 18V31M30 43V62"/>
-      <path d="M6 41H17"/>
-    </g>
-    <path d="M84 4L108 18L84 32L60 18Z" fill="#8FDDF4"/>
-    <path d="M60 18L84 32V62L60 48Z" fill="#00B4E6"/>
-    <path d="M84 32L108 18V48L84 62Z" fill="#0A8DC1"/>
+  <!-- MIRUIE のアイコン：明るい角丸の中に、ロゴマーク（平面図と線の立方体）を細い線で -->
+  <rect width="64" height="64" rx="14" fill="#f4f2ee"/>
+  <g transform="translate(5 17.6) scale(0.844)" fill="none" stroke="#1a1b1e" stroke-width="2.6" stroke-linecap="square">
+    <path d="M30 6H2V34H30"/><path d="M14 6V15M14 23V34M2 22H8"/>
+    <path d="M47 2L62 10L47 18L32 10Z"/><path d="M32 10V26L47 34V18M62 10V26L47 34"/>
   </g>
 </svg>
