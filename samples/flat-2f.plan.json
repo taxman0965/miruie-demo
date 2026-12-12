@@ -1011,7 +1011,7 @@
       18022
      ],
      "floor_level_mm": 0,
-     "ceiling_mm": 2700,
+     "ceiling_mm": null,
      "points": [
       [
        10157,
@@ -1550,8 +1550,31 @@
     }
    ],
    "voids": [],
-   "ceilings": [],
-   "floor_height_mm": 3200
+   "ceilings": [
+    {
+     "id": "1Fc1",
+     "kind": "raise",
+     "points": [
+      [
+       13797,
+       15276
+      ],
+      [
+       16527,
+       15276
+      ],
+      [
+       16527,
+       18916
+      ],
+      [
+       13797,
+       18916
+      ]
+     ],
+     "height_mm": 2700
+    }
+   ]
   },
   {
    "id": "2F",
