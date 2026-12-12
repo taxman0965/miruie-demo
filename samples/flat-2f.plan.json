@@ -8,7 +8,8 @@
   "title": "架空の2階建て（無落雪）",
   "grid_mm": 910,
   "created_by": "miruie-sample",
-  "spec": null
+  "spec": null,
+  "north_deg": 0
  },
  "floors": [
   {
@@ -745,7 +746,52 @@
    ],
    "roofs": [],
    "ceilings": [],
-   "outdoor": [],
+   "outdoor": [
+    {
+     "id": "porch1",
+     "kind": "porch",
+     "points": [
+      [
+       5460,
+       910
+      ],
+      [
+       7280,
+       910
+      ],
+      [
+       7280,
+       1820
+      ],
+      [
+       5460,
+       1820
+      ]
+     ]
+    },
+    {
+     "id": "step1",
+     "kind": "step",
+     "points": [
+      [
+       5460,
+       610
+      ],
+      [
+       7280,
+       610
+      ],
+      [
+       7280,
+       910
+      ],
+      [
+       5460,
+       910
+      ]
+     ]
+    }
+   ],
    "notes": []
   },
   {

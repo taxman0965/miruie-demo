@@ -11,10 +11,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@200;300;400;500;600;700&display=swap">
-  <script type="module" crossorigin src="./assets/app-qqjWHejU.js"></script>
+  <script type="module" crossorigin src="./assets/app-DWn17NnX.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/pending-45p7tLgw.js">
-  <link rel="modulepreload" crossorigin href="./assets/interchange-iQ0LJi3q.js">
-  <link rel="stylesheet" crossorigin href="./assets/app-DHMYkllU.css">
+  <link rel="modulepreload" crossorigin href="./assets/interchange-CSXHIqpg.js">
+  <link rel="stylesheet" crossorigin href="./assets/app-DSe-E--g.css">
 </head>
 <body>
   <div class="app">
@@ -25,12 +25,6 @@
         <div class="actions">
           <button type="button" id="menuBtn" class="act glass" aria-expanded="false" aria-label="メニュー"><svg viewBox="0 0 16 12" width="16" height="12" aria-hidden="true"><path d="M0 .5H16M0 6H16M0 11.5H16" fill="none" stroke="currentColor"/></svg><span class="badge" id="badgeMenu" hidden></span></button>
         </div>
-      </div>
-      <!-- 3 つの画面：カラー（色と形を選ぶ）・家具（置き方を変える）・歩く（部屋の中を歩く） -->
-      <div class="mode glass" id="modeSeg" role="radiogroup" aria-label="画面" hidden>
-        <button type="button" role="radio" data-mode="color" aria-checked="true">カラー</button>
-        <button type="button" role="radio" data-mode="furn" aria-checked="false">家具</button>
-        <button type="button" role="radio" data-mode="walk" aria-checked="false">歩く</button>
       </div>
       <!-- 家具：選んだ家具の枠と、回すつまみ -->
       <svg class="pick" id="pick" hidden aria-hidden="true"><polygon/><line/><g class="rot"><circle r="13"/><path d="M-5 -2A5.5 5.5 0 1 0 0 -5.5H-3M0 -5.5L-2.5 -8M0 -5.5L-2.5 -3"/></g><rect width="7" height="7"/><rect width="7" height="7"/></svg>
@@ -77,6 +71,12 @@
       <button type="button" class="bar-tab" id="barTab" aria-expanded="true" aria-label="下の板をしまう"></button>
       <!-- 見る場所（外観・階・部屋） -->
       <div class="bl glass">
+        <!-- 3 つの画面：色を選ぶ・家具を動かす・歩く（絵の形だけ。ユーザーが画像の案 A を選択 2026-12-12） -->
+        <div class="modes" id="modeSeg" role="radiogroup" aria-label="画面" hidden>
+          <button type="button" role="radio" data-mode="color" aria-checked="true" aria-label="色" title="色"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><circle cx="7" cy="8" r="1.2"/><circle cx="12" cy="7" r="1.2"/><circle cx="13.5" cy="11" r="1.2"/></svg></button>
+          <button type="button" role="radio" data-mode="furn" aria-checked="false" aria-label="家具" title="家具"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 9V7a2 2 0 012-2h8a2 2 0 012 2v2"/><path d="M3 9h3v3h8V9h3v5H3z"/><path d="M5 14v2M15 14v2"/></svg></button>
+          <button type="button" role="radio" data-mode="walk" aria-checked="false" aria-label="歩く" title="歩く"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="11" cy="3.5" r="1.5"/><path d="M11 6l-2 5 3 2v4M9 11l-2 5M10 7.5l4 2"/></svg></button>
+        </div>
         <div class="floors" id="floorSeg" role="radiogroup" aria-label="外観・階"></div>
         <div class="subs" id="subViews"></div>
       </div>
@@ -173,6 +173,10 @@
             <button type="button" id="planSave" hidden>読み取った間取りデータを保存</button>
           </div>
           <p class="help">PDF は、このブラウザの中だけで読み取ります。どこにも送りません。</p>
+        </div>
+        <div class="group" id="northBox" hidden>
+          <h2>方位</h2>
+          <div class="north-row" id="northRow"></div>
         </div>
         <div class="group">
           <h2>画質</h2>
