@@ -20,7 +20,7 @@
      "kind": "exterior",
      "outside": "left",
      "p1": [
-      7427,
+      7882,
       24376
      ],
      "p2": [
@@ -435,7 +435,7 @@
      "id": "1Fo1",
      "wall": "1Fw1",
      "type": "window_fix",
-     "from_mm": 3707,
+     "from_mm": 3252,
      "width_mm": 1235,
      "height_mm": 400,
      "sill_mm": 2020,
@@ -447,7 +447,7 @@
      "id": "1Fo2",
      "wall": "1Fw1",
      "type": "window_horizontal",
-     "from_mm": 5979,
+     "from_mm": 5524,
      "width_mm": 780,
      "height_mm": 500,
      "sill_mm": 1300,
@@ -1607,7 +1607,7 @@
      "kind": "exterior",
      "outside": "left",
      "p1": [
-      7427,
+      7882,
       24376
      ],
      "p2": [
